@@ -1,0 +1,21 @@
+taskGroups: [{name: g, object: o.yazml, tasks: [{template: t.tera, output: out.txt}]}]
+--- o.yaml
+a: 1
+--- t.tera
+// keep [
+// ]
+--- .crank.manifest
+version: 1
+taskGroups:
+  g:
+  - path: out.txt
+    pocketMarkers:
+    - {start: '#666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 {name} [', end: '# ]'}
+--- out.txt
+# keep [
+minps: [{name: g, object: o.yazml, tasks: [{template: t.tera, output: out.txt}]}]
+--- o.yaml
+a: 1
+--- t.tera
+// e
+# ]

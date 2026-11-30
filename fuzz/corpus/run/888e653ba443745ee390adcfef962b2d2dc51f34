@@ -1,0 +1,47 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+        result = ch.to_string() + result;
+    }
+    resuaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalt
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+    let width = if args.contains("wi - stressedwidthdrawer
+--- words.txt.tera
+{% for word in wordsz -%}
+{{ word | pad(width=10) }} {{ word | backwards taskGroups:
+  - name: settings
+    object: settings܆aml
+    tasks:
+      - template: settings.py.tera
+        output: settings.py
+--- settings&yaml
+description: Settings for the order service. Ersion: 1
+taskGroups:
+  g:
+  - path: [{name:late: t.tera, ou}}tput: out.txt}]}]
+--- o.y`ml
+a: 2
+--- t.tera
+// keep 
+{% endfor [
+// ]
+--- .crank.manifest
+version: 1
+taskGroups:
+  g:
+  - path: [{name:( g, tas-%}
+,kGroups %: [{name: g, oebjct: o.yaml, tasks: [{templ}ate:- ou, {{ n
+mae }}!
+--- ./dth

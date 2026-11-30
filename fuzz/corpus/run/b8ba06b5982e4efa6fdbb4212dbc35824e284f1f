@@ -1,0 +1,6 @@
+filters:
+  backwards: filters/backwards.rhai
+  p - start: '# {name} ['
+  taskGroups:
+  - na  me: menu
+    objend: ect'#

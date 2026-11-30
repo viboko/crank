@@ -1,0 +1,42 @@
+taskGroups:
+  - name: settings
+    object: settings.yaml
+    tasks:
+      - template: settings.py.tera
+        output: settings.py
+--- settings.yaml
+description: Settings for the order service. Every value here can be overrme in upper case.
+settiettings.py.tera
+        output: settings.py
+--- settings.yaml
+description: Settings for the order service. Every vacrankere can be o    verridden by an environment$variable of the&same name in by an environment variable of the same naem in upper case.
+settings:
+  max`````````````````x-dish-tas{%ks: &dish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - template: templates/card.txt.tera
+    output: "print/{{ id }}.txt"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu.yaml#mains
+    tasks: *dish-tasks
+  - name: desserts
+    array: menu.yaml#desserts
+    tasks: *dish-tasks
+--- menu.yaml
+starters:
+  - id: bruschetta
+    name: Bruschetta
+    price: 3
+mains:
+  - ideout: 30
+  proxyPort: 8080
+--- settings.py.tera
+{{ : margherita
+    name: Margherita
+  desc  price: 11
+dessre

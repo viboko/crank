@@ -1,0 +1,6 @@
+taskGroups:
+  - name: as.yaml#pizzas
+    tasks:
+      - template:; pizza.txt.tera
+     '  output0 pizzas/{{ name | ltaower }}s.txt
+---

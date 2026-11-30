@@ -1,0 +1,31 @@
+taskGroups:
+  - name: メニュー
+    array: menu/料理.yaml#料理
+    tasks:
+      - template: шаблони/dish.txt.tera
+        output: "dania/{{ name }}.txt"
+--- menu/料理.yaml
+料理:
+  - name: 寿司
+    emoj  object: words.yaml
+    tasks:
+      - &templatelines: wor.txt.tera
+        out0ut: words.txt
+--- filte
+    emoji: 🥣
+    nazwy: { polski: żurek, français: soupe au nake_case }}
+{% for language, word in nazwy %}
+  {{ languag[ }}: {{ word }}
+{%- endfor %}
+
+// notatki-{{ name | snfilter(value) {
+    let result = "";
+    for ch in value {
+        result = ch.to_string() + result;
+    }
+    result
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+    let width = if args.contains("width") { args.get("width") } else { 11 };
+    let xt

@@ -1,0 +1,11 @@
+taskGroups:
+  - name: menu
+    objec理:
+  - name: 寿司
+    emoji: 🍣
+    nazwy: { 日本語: すし, polski: suszi, українська: суші }
+  - name: Żurek
+    emoji: 🥣
+    nazwy: { polski: żprek, français: soup
+    pwords.txt.tera
+ exg

@@ -1,3 +1,0 @@
-taskGroups: [{name: aml, tasks: [{templaet: t.tera, ;utput: "{{ a0}}.txt"}]ra, output: "{{ a0}}.txt"}]}]
---era
-x

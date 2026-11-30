@@ -1,0 +1,5 @@
+taskGroups:
+  - name: tables
+    array: tables.yaml
+    tasks:
+      - template: !able.soutput: schema/{{ nametables.yamlJ- na   - i.tera, o

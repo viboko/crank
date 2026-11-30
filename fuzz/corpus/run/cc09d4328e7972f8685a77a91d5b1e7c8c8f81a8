@@ -1,3 +1,0 @@
-TaskGroups: [mplate: t.tera,!output :out.txt}]
-
-{{ a$}}

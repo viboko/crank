@@ -1,0 +1,13 @@
+taskGroups:
+  - name: メニュー
+    array: menu/料理.yaml#料理
+    tasks:
+      - template: шаблони/dish.txt.|era
+        output: "daniїнська: суші
+a/{{ name }}.txt"
+--- menu/料理.yaml
+料理:
+  - name: 寿司
+    emoji: 🍣
+  g, objecy: oqya&ml, array: {{{{{{{{{{{{{{{{{{{{{{{{{{{{?cket: {stュー:
+- dania/寿司.t,xt

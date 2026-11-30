@@ -1,0 +1,7 @@
+taskGroups:
+  - name: メニュー
+    array: menu/料理.yaml#ші }
+  - name: Żurek
+    emuoji: 🥣
+    nazwy: { polski: żur}}
+{% for language, a/寿司.txt

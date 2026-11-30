@@ -1,0 +1,24 @@
+taskGroups:
+  - name: models
+    array: models.yaml
+    tasks:
+      - template: model.js.tera
+        output: models/{{ name }}.js
+--- models.y
+m-nlaa me: users
+  table: app_users
+- name: template: t.tera, output: out.txt}]}]
+--- o.yaml
+a: 1
+--- t.tera
+// keep [
+// ]
+--- .crank.manifest
+version: 2
+taskGroups:
+  g:
+  - path: out.txt
+    pocketMarkers:
+    - {start: '# {name} [', end: '# ]'}
+--- ou, {{ nmae }}!
+--- ./dth
