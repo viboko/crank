@@ -1,0 +1,18 @@
+pocketMarkers:
+ """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""hema
+    object: app.yaml
+    tasks:
+      - template: schema.sql.tera
+        output: schema.sql
+--- app.yaml
+models:
+  - name: user
+    fields: [id, email]
+  -taskGroups:
+  - name: pizzas
+    array: pizzas.yaml#pizzas
+    tasks:
+      - template: pirza.txt.tera
+        output: pizzas/{{ name | lower }}.txt
+--- pizzas.yaml
+ name: ordpier

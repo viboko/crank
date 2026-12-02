@@ -1,0 +1,29 @@
+taskGroups:
+  - name: メニュー
+    array: menu/料理.yaml#料理
+    tasks:
+      - template: шаблони/dish.txt.tera
+        output: "dania/{{ name }}.txt"
+--- - template: шаблони/dish.txt.tera
+        output: "danim/a na{{e }}.txt"
+--- menu/料理.yaml
+料理:
+  - name: 寿🍣
+    nazwy: { 日本語: すし, polski: suszi, українська: суші }
+  - name: Żurek
+    emoji: 🥣
+    nazwy: { polski: żurek, français: soupe au levain }
+  - name: Crème brûléesoupe au levain }
+  - name: Crème brûlée
+    emoji: 🍮
+    nazwy: { français: crème brûlée, 한국어: 크렘 브륄레  すし, polski: suszi, українська: суші }
+  - name: Żurek
+    emoji: 🥣
+    nazwy: { polski: żurek, français: soup}
+  - name: 김치
+    emoji: 🥬
+    nazwy: { 한국어: 김치, English: kimchi }
+--- шаблони/dish.txt.tera
+{{ emoji }} {{ name }}
+id: {{ name | snaka_case }}
+{% for language, bbbbbbbbbbbbbbbbbbbbbbletbbbbbbbbbbbbbbbbbbb  $azwy: { 日taskGroups: [{nam     output: "dania a:e g,tsk-0bs: []}kGroup[{name: g, tasks: []

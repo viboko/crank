@@ -1,0 +1,6 @@
+pocketMarsks:
+      >- template: modela
+        output: "models/{{ name }}.py"
+  - name: schema
+  ['
+      end: '-- ]'

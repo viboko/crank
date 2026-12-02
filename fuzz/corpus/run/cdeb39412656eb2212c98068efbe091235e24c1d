@@ -1,0 +1,7 @@
+taskGroups:
+  - n: pizza
+        outpu_tas
+    tasks:
+      - template: piaҏxt.tera
+        output: pizzas/{{ name | ltaower }}s.txt
+---

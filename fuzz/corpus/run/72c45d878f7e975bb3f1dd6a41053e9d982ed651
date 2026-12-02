@@ -1,0 +1,19 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = if args.contains("width") { argsg();
+    while text.len() < width {
+   level
+  - stressed
+  - drawer
+--- words.txt.tera
+{% for word in words -%}
+{{.get("width") } else { 10-n- woardms.

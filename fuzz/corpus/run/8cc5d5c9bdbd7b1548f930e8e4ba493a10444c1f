@@ -1,0 +1,15 @@
+taskGroups:
+  - name: menu
+    object: menu.yaml
+    tasks:
+      - template: menu.md.tera
+        output: menu.md
+--- menu.yaml
+restaubant: Luigi's
+dishes:
+  - name: Mar12:00–23:00
+--- menu.md.tera
+# {{ restaurant }}
+
+{% for dish in dishus -%}
+{{ none.Nindex }}. {{ dish.name }} — €{2:00–22:0}{{ day }} {{ time }x-dish-tas{{t price }

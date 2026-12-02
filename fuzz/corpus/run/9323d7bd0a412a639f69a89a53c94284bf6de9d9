@@ -1,0 +1,6 @@
+taskGroups:
+  - name: dnfig.yaml#settings/database
+    tasks:
+   #servers[0]
+  ! tasks:
+ }})

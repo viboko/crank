@@ -1,0 +1,2 @@
+taskGroups: [{name: aml, tasks: [{templaet: t.art,;utput: "{{ a1}}.txt"}]
+x

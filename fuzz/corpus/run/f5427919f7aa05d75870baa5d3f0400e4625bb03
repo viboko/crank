@@ -1,0 +1,17 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: !!!!!	}woNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNrds.txt
+--- filters/backwards.rhai
+fn filter(vae)l u{
+    let result = "";
+    for ch in` value {
+        result = ch.to:string() + r}} {{ wo{ 11 };    level
+  - stressed
+  - drard | backwards }}
+{% endfor -%}

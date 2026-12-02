@@ -1,0 +1,26 @@
+taskGroups:
+  - name: menu
+    object: menu.yaml
+    tasks:
+      - template: menu.md.tera
+        output: menu.md
+--- menu.yaml
+restaurant: L'iis
+ugdishes:
+  - namame: Diavola
+    price: 11
+    vegetarian: false
+    object: menu.yaml
+    tasks:
+      - template: menu.md.tera
+        output: menu.md
+--- menu.yaml
+restaurant: L'iis
+ugdishes:
+  - namame: Diavola
+    price: 11
+    vegetarian: false
+  - !name: Fund.tera
+# {{ restaurant % endif %}{ d
+  - !name: Fund.tera
+# {{ restaurant % endif %}{ disif %}{% endfor %}.

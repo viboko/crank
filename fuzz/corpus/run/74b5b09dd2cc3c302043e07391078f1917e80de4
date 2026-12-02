@@ -1,0 +1,22 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: woNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNrds.txt
+--- filters/balue) {
+    let result = "";
+    for ch in` value {
+        result = ch.to:string() + r}} {{ wo{ 11 };    let text =уalue.to_stringext.len() < width
+ {        t o.yaml, tasks: [{template: t woNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNrds.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in` value {
+        result = ch.to:string() + r}} {{ wo{ 20 };    let text =уalue.to_stringext.lestring() + r}} {{ wo{ 11 };    let text =уalue.to_stringext.len() < width
+ {        t o.yamlr    object: words.yaml
+    taname: Żurek
+    emoji-%}
