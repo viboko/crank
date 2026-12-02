@@ -151,7 +151,9 @@ Release, which only exist in `release.yml`. So the first real run on a
 tag isn't the first time any of it has run, and a PR's checks list only
 jobs that can run on it. Every PR builds all five targets: Linux on
 x86_64 and arm64, macOS on Apple silicon and Intel, and Windows on
-x86_64. Its `reproducible` job also builds the Linux binary twice, from
+x86_64. (The one exception is a PR that only changes the fuzz corpus,
+which skips the dry run — see [`docs/fuzzing.md`](fuzzing.md#ci).) Its
+`reproducible` job also builds the Linux binary twice, from
 two directories, and fails unless the results are identical, and a tag
 only publishes once that passes.
 

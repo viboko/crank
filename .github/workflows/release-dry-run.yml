@@ -7,6 +7,10 @@ name: Release dry run
 # to publishing, for every target — so a change that would break the
 # next release fails here rather than on its tag. Publishing itself is
 # release.yml's, which only runs on a version tag.
+#
+# The exception is a PR that only changes the fuzz corpus, which no build
+# reads: `gate` skips the builds. Not `paths-ignore`, which only looks at
+# a PR's first 300 files — a corpus update can be bigger than that.
 on:
   pull_request:
 
@@ -14,7 +18,30 @@ permissions:
   contents: read
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.gate.outputs.run }}
+    steps:
+      # Depth 2: a PR checks out its merge commit, whose first parent is
+      # the base branch, so `HEAD^1..HEAD` is exactly the PR's changes.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+
+      - name: Check for changes outside the fuzz corpus
+        id: gate
+        run: |
+          if git diff --quiet HEAD^1 HEAD -- . ':(exclude)fuzz/corpus'; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   binaries:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     uses: ./.github/workflows/release-build.yml
     permissions:
       contents: read

@@ -158,15 +158,49 @@ jobs:
       - name: Crate package contents
         run: just package-check
 
+  # Whether `e2e` has anything to check: always, except on a PR that only
+  # changes the fuzz corpus (fuzz-extend.yml's weekly one). That's data
+  # only fuzz.yml's `replay` reads.
+  e2e-gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.gate.outputs.run }}
+    steps:
+      # Depth 2: a PR checks out its merge commit, whose first parent is
+      # the base branch, so `HEAD^1..HEAD` is exactly the PR's changes.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+
+      - name: Check for changes outside the fuzz corpus
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = pull_request ] && git diff --quiet HEAD^1 HEAD -- . ':(exclude)fuzz/corpus'; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   # The end-to-end suite against the real binary, on each operating
   # system crank ships for. Only the suite: the linters in `ci` give the
   # same answer everywhere, so they stay Linux-only.
+  #
+  # When `e2e-gate` says there's nothing to check, every step is skipped
+  # rather than the job: each `e2e (<os>)` is a required status check, and
+  # a matrix job skipped by its own `if` never expands, so those checks
+  # would never report and would block the PR forever. The empty job runs
+  # on Linux whatever its name says, so it doesn't wait for a macOS or
+  # Windows runner.
   e2e:
+    needs: e2e-gate
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
-    runs-on: ${{ matrix.os }}
+    runs-on: ${{ needs.e2e-gate.outputs.run == 'true' && matrix.os || 'ubuntu-latest' }}
     # The justfile's recipes run under bash, which Windows runners also
     # have (Git Bash).
     defaults:
@@ -174,29 +208,35 @@ jobs:
         shell: bash
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: needs.e2e-gate.outputs.run == 'true'
         with:
           persist-credentials: false
 
       # The toolchain rust-toolchain.toml pins; rustup directly, not an
       # action — see the `ci` job.
       - name: Install Rust
+        if: needs.e2e-gate.outputs.run == 'true'
         run: rustup toolchain install --no-self-update
 
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        if: needs.e2e-gate.outputs.run == 'true'
 
       - uses: ./.github/actions/setup-tools
+        if: needs.e2e-gate.outputs.run == 'true'
         with:
           tools: just
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: needs.e2e-gate.outputs.run == 'true'
         with:
           python-version: "3.11"
 
       - name: E2E tests
+        if: needs.e2e-gate.outputs.run == 'true'
         run: just test-e2e
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        if: always()
+        if: always() && needs.e2e-gate.outputs.run == 'true'
         with:
           name: robot-report-${{ matrix.os }}
           path: target/robot
