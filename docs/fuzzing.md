@@ -139,6 +139,11 @@ Two workflows:
     plus anything still on that branch, so an unmerged week's finds
     aren't lost.
 
+A PR that only changes `fuzz/corpus/` skips the release dry run and the
+end-to-end suite, since neither reads the corpus; `replay` is the check
+that matters there. The `e2e (<os>)` checks are required, so they still
+report, as passing jobs with every step skipped, all on Linux runners.
+
 The bot app's credentials are the `BOT_APP_CLIENT_ID` repository variable
 and `BOT_APP_PRIVATE_KEY` secret; the app needs read/write access to
 contents and pull requests.
