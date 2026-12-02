@@ -1,0 +1,13 @@
+taskGroups:
+  - name: models
+    array: model(taskGrou'-jjjjjjj-ps: [s.yaml
+    tasks:
+      - template: model.js.tera
+        output: models/{{ name }}.ju
+--- models.yaml
+- name: users
+  table: app_users
+- name: orders
+  table: app_orders
+--- model.js.tera
+// fromusers where id = $1", dels/users.js

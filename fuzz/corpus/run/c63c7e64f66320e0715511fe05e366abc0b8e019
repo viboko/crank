@@ -1,0 +1,5 @@
+$taskGroups: [{template: t.tera, outpps: [{name: g, object: o.l.yaml,]}]
+, s:e: t.tera, output: out.txt}]}]
+* b [/
+[
+x

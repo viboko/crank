@@ -1,0 +1,33 @@
+pocketMarkers:
+  - start: '# {name} ['
+    end: '# ]'
+taskGroups:
+  - name: models
+    array: app.yaml#models
+    tasks:
+      - template: model.py.tera
+        output: "models/{{ name }}.py"
+  - name: schema
+    object: app.yaml
+    tasks:
+      - template: schema.sql.tera
+        output: schema.sql
+--- app.yain model.fields %}
+    {{ fiemd }} TEZT{% if not loop.last %},{% endif %}
+{%- endfor %}
+);
+{% endfor %}
+-- indexes [
+-- ]
+--- models/user.py
+# Generatank from app.yaml.
+PAGE_SIZES = [19, 50]
+
+
+class Umodels
+    tasks:
+      - template: model.py.tera
+    E INDEX users_email ON users (email);
+-- ]
+--- .crank.manifest
+version: 

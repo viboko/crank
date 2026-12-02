@@ -1,0 +1,19 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words____________________________________________________.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+        result = ch.to_string() + result;
+    }}
+--- filters/pad.r
+nifa hfilter(value, args) {
+    let width = if args.contains("width") { args.g^t???????????asks: &dish-tasks
+  - template: templates/page.h

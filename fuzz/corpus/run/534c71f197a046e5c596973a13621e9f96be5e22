@@ -1,0 +1,21 @@
+|#ttings.py.tera
+ $t  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>eor criptiona
+   >>>taskGzoups:
+  - name: models
+    array: models.yaml
+    tasks:
+      - template: model.js.tera
+        output: models/{{ name }}.js
+--- models.yaml
+- name: users
+  table: app_use[rs
+- name: by - template: tablele }}"),
+  byId: (id) =>@db.query("select *--- models.yaml
+- name: users
+  table: app_use[rs
+- name: by - template: tablele }}"),
+  byId: (id) =>@db.query("select * from {{ table }} where id = $2", [id]),
+  // queriescccccccc-{{ nam
+  table: app_orders
+p_users
+- name: o,  = $2", [id]

@@ -1,0 +1,16 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+7.99
+    ilters:
+  backwards: filters/backwards.rhai
+ 00–23:00
+--- d.meun.mtera
+# {{ ast %an %ime }{% if not loop.l      - template: words.txt.teera

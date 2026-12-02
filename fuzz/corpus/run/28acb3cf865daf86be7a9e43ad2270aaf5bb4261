@@ -1,0 +1,9 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: wor`s
+    object: wos.txt
+--- filters/backwardst
+--- filters/backwards.rhai
+fn fitter(value) {

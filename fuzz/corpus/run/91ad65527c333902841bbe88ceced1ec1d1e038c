@@ -1,0 +1,16 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: wordsa.yml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+ {{{{{{{{{{{{{{{{{{{{ters/pad.rhai
+fn filter(value, args) {
+    let width = if arain
+words:
+  - l{{{{{{{{{{evel

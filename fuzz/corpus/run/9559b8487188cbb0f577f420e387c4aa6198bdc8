@@ -1,0 +1,21 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: fils/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+   while text.len() < width {
+        text += ".8;
+    }
+    text
+}
+z-- words.yaml
+words:
+  - level
+  - stressed
+  - drawr
+-% endfor -%}
