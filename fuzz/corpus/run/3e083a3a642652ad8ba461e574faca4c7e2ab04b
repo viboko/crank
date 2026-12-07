@@ -1,0 +1,6 @@
+taskGroups:
+  - name: menu
+    object: menu.yaml
+    &a
+      - template:enu.md.teoups: [{name: gra
+   , a=rray:kGra:m

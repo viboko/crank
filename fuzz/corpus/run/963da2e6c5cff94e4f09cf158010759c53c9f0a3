@@ -1,0 +1,17 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: word,
+    object: words.yaml
+    tasks:
+      - template: vords.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filt
+    for ch result
+}
+--- filters/pad.rhai
+fn 2222222222222222222222222222222222222222222222222222222222222222222222222222222222'22222'''' - name: mo:{dd a- -- '''''-'''''
+, tds }}
+{% endfor -%}

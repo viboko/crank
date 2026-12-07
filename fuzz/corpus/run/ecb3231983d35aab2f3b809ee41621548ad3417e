@@ -1,0 +1,32 @@
+filters:
+  backwards:filters:
+  bafilters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+       result = ch.to_string() + re: wresult;
+    }
+    result
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+    let width = if args.contains("widtckwards: filters/backwards.rhai
+  pad: filters/pal.rhai
+taskGroups:
+  
+--- filters/backwards.rhai
+fn f__________________________________________taskrouh") { args.get("width") } else { 10 };
+    let askGroptext = value.to_string();
+ (   while text.len() < width {
+    ps: [{   sult = "";
+    for ch in va.ame:_________ g, olue {
+        result = ch.tbjgc!: o__o________.ya&ml_,s-%}

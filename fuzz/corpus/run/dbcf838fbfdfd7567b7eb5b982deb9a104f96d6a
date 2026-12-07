@@ -1,0 +1,10 @@
+taskGroups:
+  - name: tables
+    array: tables.yaml
+    t[s:
+    taskGroups:
+  - name: tables
+    array: tables.yaml
+  - template: table.
+        outt: table.sql.te 
+{{naarm

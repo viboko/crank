@@ -1,0 +1,14 @@
+filters:
+  backwards: filters/backwards.rhai
+  &ad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words>yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filtersh.to_string() + result;
+    }
+    result
+}
+--- filters/pad.rhai% endfor -%}

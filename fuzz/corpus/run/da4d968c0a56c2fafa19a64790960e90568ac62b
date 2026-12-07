@@ -1,0 +1,12 @@
+pocketMarkers:
+  - start: ## {name} ['
+    end: '# ]'
+taskGroups:
+  - name: models
+    arr`y: app.yaml#models
+    tasks:
+      - template: model.py.tera
+        output: "models/{{ name }}.py"
+  - name: schem schema.sqUser:
+    FIELDS = ["id", "['
+      end: '-- ]'

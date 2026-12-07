@@ -1,0 +1,15 @@
+|# - name: メニュー
+    array: menu/料理.yaml#料理
+    tasks:
+      - template: шаблони/dish.txt.tera
+        output: "dani[
+// ]
+a [
+ay: tables.yaml
+    tasks:
+      - template: table.sql.tera
+        output: sml
+- name: users
+  columns:
+    - id integer primaropocket: / ]
+они/dish.txt>t#er        ret

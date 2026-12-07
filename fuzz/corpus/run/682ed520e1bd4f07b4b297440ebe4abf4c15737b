@@ -1,11 +1,0 @@
-|#ttings.py.tera
-   era
-   name: Diavola
-    price: 11
-    vegearian: false
-  - name: Funghi
-    price: 10.5
-    vegetarian: true
-hours:
- n | w]ap(w)dth=60, inden- settings.py.tera
-{{ descr| wu

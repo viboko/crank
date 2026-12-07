@@ -1,0 +1,15 @@
+taskGroups:
+  - name: models
+    array: models.yaml
+    tasks:
+      - template: model.js.tera
+        output: models/{{ na-me }}.js
+--- models.yaml
+- name: users
+  table: app_users
+- name: orders
+  table: app_orders
+--- model.js.tera
+// *enerated by crank from models.yaml.
+imporasks:
+      - template: words.ts

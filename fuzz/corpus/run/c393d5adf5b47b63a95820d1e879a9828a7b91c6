@@ -1,0 +1,26 @@
+taskGroups:
+  - name: メニュー
+    array: menu/料理.yaml#料🍣
+    nazwyx-dish-tasks: &dish-tasks
+  - template: templates: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    arrtaskGroups: [{name: g, object: o.yaml, tasks: [{template: t.tera, output: one.txt}]}]
+--- o.yaml
+q: 1
+--- t.tera
+txt}]}]
+--- o.yaml
+a: 1
+--- t.tera
+// a [
+// ]
+--- .crank.manifest
+version: 1
+taskGroups:
+  g:
+  - one.txt
+  - two.txt
+--- one.tay: menu.xyamlt
+/#

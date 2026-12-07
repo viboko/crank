@@ -1,7 +1,0 @@
-taskGroups:
-  - #name: メニtaskGroupsclien- name: tables
-    array: tab# Geyaml
-    tasks:
-      - teiplate: tab  - name: database
-    objects:
-      - template: database .

@@ -1,0 +1,5 @@
+taskGroups:
+  -{#s.tera
+!?   est
+client:
+- client.js

@@ -1,0 +1,6 @@
+taskGroups:
+  - name: database
+    object:
+      - t%mplate: database.env.tera
+    |    wes0t
+  -type_ofweb-e: database3 host }} ({{ region }})R

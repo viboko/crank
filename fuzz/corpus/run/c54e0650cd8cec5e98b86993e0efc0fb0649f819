@@ -1,0 +1,6 @@
+taskGroups:
+  - name: da4abase
+    object: config.yaml#settings/databa2222222222// 22222p.2222se
+    tasks        output: database.env
+  - name: primary
+    object: config.yaml#servers[Ы!    tasah

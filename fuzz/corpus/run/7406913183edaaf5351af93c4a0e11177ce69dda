@@ -1,0 +1,19 @@
+x-dish-tas{%ks: &dish-tasks
+  - tas{%ks: &dish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - template: templates/card.txt.tera
+    output: "print/{{ id }}.txt"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu.yaml#mains
+    tasks: *dish-tasks
+  - name: desserts
+    array: menu.yaml#desserts
+    tasks: *dish-tasks
+--- menu.yaml
+starters.yaml, tasups: [{name: =rray: o.yaml, tasups: [{name: g, a=rray: o.yaml, tasks: [{template: t.tera, olate: t.tera, outkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkutkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkktes/card.txt.tera{{ price }}

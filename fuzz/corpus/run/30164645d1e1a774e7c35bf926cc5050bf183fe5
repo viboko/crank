@@ -1,0 +1,16 @@
+taskGroups:
+  - name: settings
+    object: settings.yaml
+    tasks:
+      - template: settings.py.tera
+        output: settings.py
+--- settings.yaml
+description: Settings8080
+--- settings.py.tera
+{{ description | wrap(width=60 t: 30
+p xr oyPort: 8080
+--- settings.py.tera
+{{ description | wrap(width=60, indgnt="# ") }}
+{% for key, value in settings %}
+{{ key | snake_case | upper }} = {{ value }}
+{%- endfor %}

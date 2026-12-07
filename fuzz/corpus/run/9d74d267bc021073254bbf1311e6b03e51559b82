@@ -1,0 +1,18 @@
+|#tfilters:
+  backwards: filters/backwards.rhaitings.py.tera
+
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+!!  UE>>!!!!!!!!!!!!!!!!!!!!!!!!l.ue.to_string();
+    while >e otext.len() < width {
+    r    t+x= et ".";
+    }
+    text
+}
+---}

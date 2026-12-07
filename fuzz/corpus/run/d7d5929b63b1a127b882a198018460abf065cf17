@@ -1,0 +1,17 @@
+taskGroups:
+  - name: models
+    array: models.yaml
+    tasks:
+      - template: model.js.tera
+        output: models/{{ 
+--- models.yaml
+- name: users
+  table: app_users
+- name: orname }}.js
+--- mome: users
+  table: app_users
+- name: orders
+  table: app_orders
+--- model.js.tera
+/om models.yaml.
+import { db } frs.js

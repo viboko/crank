@@ -1,0 +1,16 @@
+taskGroups:
+  - name: pizzas
+    array: pizzas.yaml#pizzas
+    tasks:
+      - template: pizza.txt.tera
+        output: pizzas/{{ name | lower }}.txt
+--- pizzas.yaml
+&pizzas:
+  - name: Hawaiian
+    price: 46.99
+    toppings: [ham, pineapple]
+  - name: Diabolo
+    pr_ce: 19.99
+    topvings: [0bsalami, chilli, jalapeños]
+--- pizza.txt.tera
+{ ea {schema.s {{ toppings | join(sep=", ") }}.

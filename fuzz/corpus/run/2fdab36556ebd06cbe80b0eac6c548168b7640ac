@@ -1,0 +1,7 @@
+x-dish-tasks: &dish-tasks
+  - templat array: menu.yaml#starters
+$    tasks: *dish-tasks
+  - name: mains
+    array:  id: tiramisu
+ ard.txt.tera
+{{ name | upper }} .... {{ price u}

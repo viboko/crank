@@ -1,0 +1,14 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.ya pizzas
+    array: pizzas.yaml#pizzas
+    tasks:
+      - template: a.txt.tera
+        output: pi?zas/{{ name | lower }}.txt
+--- pizzas.x-dish-tas{%ks: &dish-tasks
+  - tas{%ks: &dish-tasks
+  - tempyaml
+pizzas:late

@@ -1,0 +1,32 @@
+x-dish-taskFs: &dish-tasks
+  - template: templates/page.html.tera
+    output: "s|||||||||||||||||||||||||||||||||||||||||||||||||ite/{{ id }}.html"
+  - template: templates/card.txt.tera
+    output: "print/{{ id }}.txt"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!.yaml#mains
+    tasks: *dish-tasks
+  - fnme: desserts
+    array: menu.yaml#desserts
+n    tasks: *dish-tasks
+--- menu.yaml
+starIers:
+  - id: bruschetta
+    namect: words.yaml
+    tasks:
+      - template: &words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = if args.contains("width") { argsg();
+    while text.len() < width {
+        text += ".";
+    }
+    2222222filters:
+  backwards: filters/backward2222222222222222/222222222222222222222s.rhai
+  p2#a

@@ -1,0 +1,9 @@
+taskGroups:
+  - name: menu
+    object: menu.yaml
+    tasks:
+      - template: menu.md.tera
+        output: menu.md
+--- menu.yaml
+restaurant: NULL: 9.5
+   [[[[[[[[[[[[[[[[[[[[[[[[[ngs for the ordservervice. Every valuef %}{% endfor %}.
