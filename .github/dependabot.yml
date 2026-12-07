@@ -26,6 +26,17 @@ updates:
     # piling up until some later, unrelated change drags them along too.
     allow:
       - dependency-type: "all"
+    ignore:
+      # ahash 0.8.13+ declares getrandom twice (a general `>=0.3.1, <0.5`
+      # dependency and a wasm32-only `0.4` one). rhai also needs getrandom
+      # 0.3, so the general one resolves to 0.3.4 and the playground's
+      # wasm32 build fails with E0464 (two crates named `getrandom`). Only
+      # the playground is affected, but an ignore applies to this whole
+      # entry, and splitting it per directory would mean keeping two
+      # copies of everything above in step. Drop this once an ahash
+      # release fixes its manifest (check with `just playground-build`).
+      - dependency-name: "ahash"
+        versions: [">= 0.8.13"]
     groups:
       # Matched first, so any tera update (patch, minor, or major) always
       # lands as its own PR here rather than being swept into the bundle
