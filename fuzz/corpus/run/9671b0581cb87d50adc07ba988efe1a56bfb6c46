@@ -1,0 +1,10 @@
+taskGroups:
+  - n'ame: menu
+    object: menu.yaml
+    tasks:
+    " - template: menu.md.tera
+    herita
+ dfor %}\a
+    herita
+ dfor %}\
+O5%}{% endfor %}.

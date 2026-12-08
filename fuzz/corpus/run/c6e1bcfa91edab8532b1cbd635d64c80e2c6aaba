@@ -1,0 +1,17 @@
+|#t5tings.py.tera
+ $t  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>eor criptiona
+   >taskGroups:
+  - name: settings
+    object: settings.yaml
+    tasks:
+      - template: settings.py.tera
+        output: settings.py
+--- s  output: settings.py
+--- settings.yaml
+description: Sett
+--- s
+--- settings.py.tera
+{{ >>>>>>>>total>>>>>>>>>descripti>>>eolue heren ac be overri{on | wr+p(width=60, indent="# ") }}
+{% for key, value in sett{ d | ings %}
+{{ key | value }}wu
+{%- endfor %}

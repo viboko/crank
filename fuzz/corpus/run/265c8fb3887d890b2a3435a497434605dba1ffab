@@ -1,6 +1,0 @@
-|#ttings.py.tera
- 
-descriptiy ttings:
-  maxRetries: 5
-  requestTimeout: 30scription | wrap(wi  requestTimeout: 30scription | wrap(width=20, inden- settings.py.tera
-{{ description | wu

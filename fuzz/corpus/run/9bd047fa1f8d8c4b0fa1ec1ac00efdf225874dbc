@@ -1,0 +1,20 @@
+taskGroups:
+  - name: models
+    array: models.yaml
+    tasks:
+      - template: model.js.tera
+        output: models/{{ name }}.js
+--- models.yeep [
+// ]
+--- .crank.manifest
+version: 1
+taskGroups:
+  g:
+  - path: [{name:( g, tas,kGroups: [{naoups: [{name: g, object:  {
+    this.baseUrl = "{{ baseUrl }}";
+    this.timeout = /* timeout [ */ 5000 /* ] */;
+    this.headers = {
+ :
+  - name: settings
+    object: settings.yam g, object: o.yaml, tasks: [{template:- ou, {{ nmae }}!
+--- ./dth

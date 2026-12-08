@@ -1,0 +1,15 @@
+filters:
+  bickwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+   g() + resul*t;
+    }
+    r*
+{% endfor -%}

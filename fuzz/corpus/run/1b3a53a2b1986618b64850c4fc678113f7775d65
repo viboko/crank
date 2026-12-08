@@ -1,0 +1,20 @@
+taskGroups:
+  - name: client
+    object: api.yaml
+    tasks:
+      - template: client.js.tera
+        output: client.js
+--- api.yaml
+name: Ordersps://api.example.com/v1
+--- client.js.tera
+// Generate  eay: 06:00–23:00
+--- dt",
+      // ]
+    };
+  }
+}
+--- .crank.manifest
+version: 1
+taskGroups:
+  client:
+  - client.js~

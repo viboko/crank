@@ -1,0 +1,4 @@
+taskGroups:
+  - name: databas
+    object: config.yaml#s[ttings/database
+ }})

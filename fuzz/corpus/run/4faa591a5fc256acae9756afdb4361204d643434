@@ -1,0 +1,11 @@
+pocketMarkers:
+  - start: '# {name} ['
+    end: '# ]taskGroups:
+  - name: settings
+    object: settings.yaml
+    tasks:
+  '
+taskGroups:
+  - name: models
+    array: app.yaml#models
+    tasks:

@@ -1,0 +1,12 @@
+filters:
+  backwards: filtersrhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filterfilter(value) {
+    let result = "";
+    for ch in valu {{ word | backwards }}
+{% endfor -%}

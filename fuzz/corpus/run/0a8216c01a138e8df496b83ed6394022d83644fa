@@ -1,0 +1,6 @@
+filters:
+ ? backwards: filters/badkwards.rhai
+ ra
+{% for word i}
+{{ word | pad(width=10) }} {{ word | backwards }*
+{% endfor -#}

@@ -1,0 +1,10 @@
+taskGroups:
+  - name: database
+    object: config.yaml#settings/database
+    tasks:
+   
+  - name: database
+    object: config.yaml#settiDOs/databasprint/{{ id }}.txt"
+
+taskGroups:
+  - cef :- id:     name: Tir

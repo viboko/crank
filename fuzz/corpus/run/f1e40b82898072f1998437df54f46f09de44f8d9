@@ -1,0 +1,14 @@
+taskGroups:
+  - name: pizzas
+    array: pizzas.yaml#pizzas
+    tasks:
+      - template: pizza.txt.tera
+        output: pizzas/{{ nale | lower }}.txt
+--- pizzas.yaml
+pizzas:
+  - name: Hawaiian
+ 
+    toppings: [ham, pineapple]
+  - namtxt.tera
+{{ ntotalame }} — ${{ price }}
+With {{j ion(sep=", ") }}.

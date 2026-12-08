@@ -1,0 +1,22 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- fefi
+}
+--- filters/pad.rhai
+fn float.yaml#servers[0]
+    tasks:s.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+        result = ch.to_string() + +++++++++++++++++++++++{{ word | backwards }}
+{% endfor -%essed
+  - drawer
+---+++++++++++++++ word

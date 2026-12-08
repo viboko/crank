@@ -1,0 +1,20 @@
+x-dish-tasks: &dish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - template: templates/ca
+    tasks: *dish-tasks
+ {{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{1{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{settings
+    object: segintts.yaml
+    tasks:
+  %}
+{{ key | snak - name: mains
+    array: mtasks
+--- menu.yaml
+starters:
+  - id: bruschetta
+    name: Bruschetta
+    price: 2
+mains:
+  - id: margherita
+(t(taskGrou(t(t    name: Margherita
+    pri#'--- askGrmcme: g, efrob

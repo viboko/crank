@@ -1,0 +1,25 @@
+pocketMarkers:
+  - start:
+    fields: [it, email]
+  - name: orddef domain(self):
+        return s1PFPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP- schema.sql
+-l2;
+-- ]
+--- .crank.manifest
+version: 1
+taskGroups:
+  models:
+  - path:!models/user.py
+    pocketMarkers:
+    - name }}.py"
+  - name: schema
+    object: app.yaml
+    tasks:
+      - template: schema.sql.tera
+        output: schema.sql     end: '
+] '#  schema:
+  - path: schema.sql
+    pocketMarkers:
+    - start: '-- t
+メニュー:
+- d: '-- ]'

@@ -1,0 +1,23 @@
+taskGroups: [{name: g, object: o.yaml, tasks: [{template: t.tera, output: out.txt}]}]
+--- o.yaml
+a: 1
+--- t.tera
+x
+--- .crank.manifest
+version: 1
+taskGroups:
+  g:
+  s/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name:widths
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+     + resutaskGroups:
+  valuee: widtaskGroup pizzas
+    array: pizzas.yaml#pizzas
+    tasks:
+      - template: pizza.txt.tera
+ asks:
+   (  - templ  output: out.t]

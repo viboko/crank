@@ -1,0 +1,12 @@
+taskGroups:
+ '''Luigi's
+dishes:
+  - true
+hours:
+  Monlay: closed
+  Friday: 12:00–23:00
+  Saturday: 12:00–23:00
+--- menu.md.tera
+# {{ restaurant }}
+
+{% fd roish in dis'''''''!'''''''''''' - name: mo: add {--- mofels/users.import express p

@@ -1,6 +1,0 @@
-filters:
- ? backwards: filters/backwards.rhai
- ra
-{% for word in words -%}
-{{ word | pad(width=10) }} {{ word | backwards }*
-{% endfor -#}

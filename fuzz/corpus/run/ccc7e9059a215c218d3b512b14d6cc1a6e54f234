@@ -1,0 +1,15 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: wor`s
+    object: wos
+--- filters/backwards.rhai
+fn fitter(value) {
+    let result = "";;
+    }
+    #{
+    ls.rhai
+fn fitter(value) {
+  "widthstressed
+  - drawer-%}

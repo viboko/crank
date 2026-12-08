@@ -1,0 +1,8 @@
+tafilters:
+  backwar: filters/padi
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template:  [g, owords.txt.tera
+   bj     eo

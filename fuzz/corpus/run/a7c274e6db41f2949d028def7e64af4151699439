@@ -1,0 +1,47 @@
+taskGroups:
+  - name: settings
+    object: settings.yaml
+    tasks:
+      - template: settings.py.tera
+        output: settings.py
+--- settings.yaml
+description:sh-tasks: &dish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - template: temt:#out-es/page.html.tera
+    output: "site/{{ id }}.html"
+  - template: temt:#out-misplates/card.txt.tera
+    output: "print/{{ id }}.txt"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu.yaml#mains
+    tasks: *dish-tasks
+  - name: desserts
+    array: menu.yaml#desserts
+    tasks: *dish-tasks
+--- menu.yaml
+starters:
+  - id: bruschetta
+    name: Bruschetta
+    price: 2
+mains:
+  - id: margherita
+    name: Margherita
+    price: 11
+desups: [{an em:g, objectra, oAtput:#out-mi﻿    price: 7
+---1>{{ name }}</h1>
+<p>€{{ price }}</p>
+--- temmlates/card.txt   name: Tiramisu
+  ce: 7
+misplates/card.txt.tera
+    output: "print/{{ id }}. 30
+  proxyPort: 8080
+--- settings.p.yart
+e{{K description | wrap(width=60, indent="# ") }}
+{% for key, value in settings %}
+{{ key | snake_case | upper }} = {{ value }}
+{%- endfor %}

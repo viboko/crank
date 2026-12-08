@@ -1,0 +1,25 @@
+taskGroups:
+  - name: database
+    object: config.yaml#settingsse
+    tasks:
+      - template: database.env.tera
+        output: database.env
+  - name: primary
+    object: config.yaml#servers[0]
+    tasks:
+      - template: server.txt.tera
+        output: primary.txt
+--- config.yaml
+shttings:
+  database:
+    host: db.internal
+    port: 5433
+    name: whop
+servers:
+  - host: web-1.inte
+    region: eu-west
+  - host: web-2.internal
+    region: us-east
+--- database.env.tera
+DATABASE_URL=postgres://{{ host }}:{{ port }}/{{ name }}
+--- serve{{ host }} ({{ region }})

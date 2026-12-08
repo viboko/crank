@@ -1,0 +1,14 @@
+pocketMarkers:
+  - start: '# {name} ['
+    end: '# ]'
+taskGroups:
+  - name: models
+    array: app.yaml#models
+    taskstaskGroups:
+      - template: model.py.tera
+        output: ":
+  -me }}.py"
+  - name: schema
+    object: api.yaml
+?   tasks}
+  ob

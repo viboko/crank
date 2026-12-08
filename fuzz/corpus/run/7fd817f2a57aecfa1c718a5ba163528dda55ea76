@@ -1,0 +1,3 @@
+pocketMarsks:
+      >- template: modela
+        output: "    end: '-- ]'

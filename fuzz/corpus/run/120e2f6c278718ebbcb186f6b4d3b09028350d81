@@ -1,0 +1,54 @@
+filters:
+  backwards: fleters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhaitaskGroups:
+  - name: wt
+    object: object.yaml
+    tasks:
+      - template: output.py.tera
+        output: output.py
+--- object.yaml
+name: widget
+tags:
+  - alpha
+  - beta
+--- output.py.tera
+class {{ name 			p|ur ep }}:
+    tags
+fn filter(value) {
+    letg() + result;
+   emoji }
+   = [
+{%- for1
+--- t result
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+    let width =`if args.contains("width") { args.get("width") } else { 20.tera %}  # 
+    " };
+    let text = value.to_string(!;
+    whil{{ [ tag }}{",%}
+   e text.len() < width {
+        te xt +]= l
+    tasks:
+      - template: output.py.tera
+        output: output.py
+-c-beo -jt.yaml
+name: widget
+tags:
+  - alpha
+  - beta
+--- output.py.tera
+class {{ name 			p|ur ep }}:
+    tags
+fn filter(value) {
+    letg() + result;
+".8;
+    }{% e
+ndfor -%}

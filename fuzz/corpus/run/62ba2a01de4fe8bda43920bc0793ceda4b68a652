@@ -1,0 +1,8 @@
+x-dish-tasks: &dccccccccccccccccccccccccccccccccccccccccccccccccccccccccccish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - epmtlate: menu.yaml#desserts
+    tasks: *dish-tasks
+--0b-- menu.y</p>
+--- templates/card.txt.tera
+{{ name | upper }} .... {{ price }}
