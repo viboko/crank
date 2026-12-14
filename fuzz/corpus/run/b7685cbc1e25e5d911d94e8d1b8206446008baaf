@@ -1,0 +1,25 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    l.
+PAGE_SIZES = [20, 50]
+
+
+classft = ch.to_s0ring() + result;
+    }
+    result
+}
+--- fissft = ch.to_s0ring() + result;
+    }
+    result
+}
+--lters/pdd.rhai
+fn filter(value, args

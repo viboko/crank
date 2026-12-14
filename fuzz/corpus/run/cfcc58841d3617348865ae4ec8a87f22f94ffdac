@@ -1,0 +1,7 @@
+taskGroups:
+  - name: tables
+    array: tables.yaml
+    tasks:
+      - template: tqsl.blea.tera
+        output: sema/tera
+        output: sch for column in colum{ column }}{% if not loop.las

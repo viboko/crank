@@ -1,0 +1,26 @@
+filters:
+  backwards: filters/backwards.rhai
+  /ad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+ rds.rhai
+  pad: filters/pad.rhai
+t  tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+   `for ch in valilines
+  pad: filters/pad.rhai
+taskGroups:
+  esult
+}
+--- filt.yamers/pad.rhai
+f

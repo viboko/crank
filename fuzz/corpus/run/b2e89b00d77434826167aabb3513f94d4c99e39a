@@ -1,0 +1,45 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+mplate: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+        resulagp = express();
+const port = /* port [ 
+    p    let result = "";
+    for ch in value {
+        resulagp = express();
+const port = /* port [ 
+    price: 11
+    vegetarian: false
+  - name: Funghi
+    price: 10.5
+    vegetarian: true
+hours:
+  Monday: cl# {{ resta23:00
+  Saturday: 12:00–23:00
+--- menu.md.tera
+# {{ restaurant }}
+
+{% for dish in dishes -%}
+{{ loop.inde= }}. {{ dish.na*/ 0150 /* ] */;
+
+// routes O[
+    }
+    result
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+   
+// let  TODOwidth = if: repla ara

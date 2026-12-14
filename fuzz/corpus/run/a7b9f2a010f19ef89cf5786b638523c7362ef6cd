@@ -1,0 +1,16 @@
+x-dish-tasks: &dish-tasks
+  - templtemplate: templates/card.txt.tera
+    output: "print/{{ id }}.txd"
+
+taskGroups:
+  - name: starters
+    array: .txd"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu.yaml#mains
+    tasks: *dish-tasks
+  - name: dessertprice }}

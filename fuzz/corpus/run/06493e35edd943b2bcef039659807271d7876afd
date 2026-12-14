@@ -1,0 +1,6 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  -0nameilter(value) {
+  ?  let res%}

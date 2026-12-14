@@ -1,0 +1,15 @@
+taskGroups:
+  - name: tables
+    array: tables.yaml
+    tasks:
+      - template: table.sql.tera
+        output: schema/{{ name }}.sql
+--- tables.yaml
+- name: users
+  cx-dish-tasks: &dish-tasks
+  - template: templats
+    array: menu.yaml#mainBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBs
+    tasks: *dish-tasks
+  - name: desserts
+ truerray: menu.les.yaml
+ ar t

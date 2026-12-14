@@ -1,0 +1,6 @@
+filters:
+  backwards: fiilter(valKue) {
+    let result = "";
+    for ch in value {
+         f.in value {
+        -%}

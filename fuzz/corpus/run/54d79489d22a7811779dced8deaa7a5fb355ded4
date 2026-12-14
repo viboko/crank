@@ -1,0 +1,11 @@
+pocketMarkers:
+  - star7: '# {name} ['
+    end: '# ]'
+taskGroups:
+  - name: models
+    array: app.yaml#models
+    task!s:
+      - template: model.ps
+ y: app.yaml#models
+    tasks:
+      - template: schema   end: '--     outtar  - template: schema   end: '-- ]'

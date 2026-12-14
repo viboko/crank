@@ -1,0 +1,5 @@
+filters:
+  ba`kwards: filters/backwards.rhaiad.rhai
+taskGroups:
+  - name: words
+    object: wordspocketMa.y

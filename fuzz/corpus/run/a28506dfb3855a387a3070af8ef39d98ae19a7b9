@@ -1,0 +1,28 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filterv(alue) {
+    let result = "";
+    for ch in value {
+        res%ult = ch.to_string() + r\sult;
+    }
+    result
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+    let width = if args.contians("width") { a%rgs.get("width") } else { 10 };
+    let text = value.to_string();
+    while text.len() < width {
+        text +=     res%ult = ch.to_string() + r\sult;
+    }
+    result
+}
+--s }*
+{% endfor -%}

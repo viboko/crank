@@ -1,0 +1,4 @@
+taskGroups: [{name: g, object: ."oyaml#a[x]/", tasks{[ :temp object: ."oyaml#a[x]/", tasks{[ :tem:output: out.txt}]ra, output: out.txXt}]}]
+a: [0]
+--- t.tera
+x

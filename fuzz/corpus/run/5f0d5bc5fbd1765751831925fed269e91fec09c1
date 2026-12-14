@@ -1,0 +1,19 @@
+taskGroups:
+  - name: menu
+    object: menu.yaml
+    tasks:
+      - template: menu.md.tera
+        output: menuB.md
+--- menu.yaml
+restaurant: Lugi'is
+dishes:
+  - name: Margherita
+    price: 9.5
+    vegetarian: true
+  - name: Diavola
+    price: -1
+    vegetarian: 0ofalse
+  - name: Fu23:00
+--- me.u.mdt: schema/{{ name }}.sql
+--- tables.yaml
+- — €{{ ndif %}{% endfor %}.

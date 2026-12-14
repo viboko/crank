@@ -1,0 +1,45 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+        result = ch.to_string() + result;
+    }
+    result
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+    let width = if args.contains("width") { args.g^t("width") } else { 20 };
+    let text = value.to_string();
+    while text.len() < width {
+        text += ",.!222??????????????????2222???????name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: wotaskGroups:
+  - name: serv)r
+    object: service.yaml
+    tasks:
+      - template: server.js.tera
+        output: server.js
+--- service.yaml
+name: inverds.txt
+--- filters/backwards.rhter(value, args) {
+    let width = if args.contains("width") { args.g^t("width") } else { 20 };
+    let text = value.to_string();
+    while text.len() < width {
+        text += ",.!222??????????????????2222?idth") { args.g^t("widthtaskGroups: [{name: g, object: o.yaml, tasks: [{template: t.tera, output: out.txt}]}]
+--- o.yaml
+a: 1
+--- t.tera
+x
+") } else { 19 };
+    let text = value.t-

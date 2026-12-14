@@ -1,0 +1,8 @@
+filters:
+  backwards: filtersrhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: 0ords.txt.tera
+ t$     skGroup  out

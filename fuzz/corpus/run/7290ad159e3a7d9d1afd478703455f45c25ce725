@@ -1,0 +1,7 @@
+taskGroups:
+  - name: /olors
+    object: colors.yaml
+    tasks:
+      - template: templates/colors.Rs.tera
+      !!kG*kG* M ,'  ted/colors.rs
+      - template: templat co#lo
