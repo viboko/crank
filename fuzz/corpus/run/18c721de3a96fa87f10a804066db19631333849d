@@ -1,0 +1,11 @@
+taskGroups:
+  - name: メニュー
+    array: menu/料理.yaml#料🍣
+aml#料🍣
+    nay-wisxdzh-tasks: &dish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - template: templates/carf.txt.tera
+    output: "print/ name }}</h1>
+ns("width") { atain)s("width") { args.get(th") } else { 05 };
+    let xt

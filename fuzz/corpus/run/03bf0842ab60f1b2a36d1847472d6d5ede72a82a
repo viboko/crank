@@ -1,0 +1,23 @@
+filters:
+  backward:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(valle text.len() < w     {
+        text += ",.";
+    }
+    text
+}
+--- words.yaml
+w stressed
+  - drawer
+--- wo&rds.txt.tera
+{% fords -%}
+{{ word | pad(width=10) }} {{ word | backwards }}
+{% endfor -%}

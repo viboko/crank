@@ -1,0 +1,7 @@
+pocketMarkers:
+  - start: ## {name} ['
+    end: '# ]'
+taskGroups:
+  - name: models/{{ name }}.py"
+  - name: schem sch = ["id", "['sqUser:
+    '-- ]'

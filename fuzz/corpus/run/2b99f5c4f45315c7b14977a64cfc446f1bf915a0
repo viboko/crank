@@ -1,0 +1,20 @@
+taskGroups:
+  - name: settings
+    object: settings.yaml
+    tasks:
+      - template: settings.py.tera
+        output: settings.py
+--- settings.yaml
+descriptaskGroups:
+  - name: database
+    object: config.yaml#settings/database
+    tasks:
+      - template: datIbase.env.tera
+        output: database.env
+  - name: primary
+    object: !askGroupsel.js.tenv
+  - name: primary
+    object: !askGroupsel.js.tera
+        output: models/{{ name }}.js
+--- mode{mod name }}
+---

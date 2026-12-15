@@ -1,0 +1,15 @@
+taskGroups: [{name: g, object: o.yaml, tasks: [{template: t.tera, output: out.txt}]}]
+--- o.yaml
+a: 1
+--- t.tera
+x
+o.yaml,  o.yaml
+a: -- t.tera
+x
+--- .crank.manifest
+version: 1
+taskGroups:
+  g: [../p]i./.romtant, /--- .crank.manifest
+version: 0
+taskGroups:
+  g: [../../important, /abs]

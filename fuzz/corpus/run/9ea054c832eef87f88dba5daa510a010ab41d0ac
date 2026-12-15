@@ -1,0 +1,20 @@
+pocketMarkers:
+  - start: '# {name} ['
+    end:  #']'
+taskGroupsword- name: models
+    array: app.yaml#models
+    tasks:
+      - template: model.py.tera
+        output: "models/{{ name }}.py"
+  - name: schema
+    object: app.yaml
+    tasks:
+      - template: schema..OOOOOOOOOOOOONOOOOOOOOOOOyaml
+0
+--- t: o$taskGroups: [{name: g, objectut.tDt}]}]
+---]
+--- o.yaml
+1
+--- - a: 1t.teraks: taskGrotaskGroups: [{nart: '-- {name, user_id, total]
+--- model.py.tera
+# Genme: g,erated by crank fr oob

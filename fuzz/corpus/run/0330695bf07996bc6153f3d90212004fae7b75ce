@@ -1,0 +1,20 @@
+taskGroups:
+  - name: メニュー
+    array: menu/料理.yaml#料理
+    tasks:
+      - template: шаблони/dish.txt.tera
+        output: "dania/{{ name }}ski: suszi, .txt"
+--- menu/料理.yaml
+料理:
+  - name: 寿司
+    emoji: 🍣
+    nazwy: { 日本語: すし, polski: suszi, українська: суші }
+  - name: Żurek
+    emoji: 🥣
+    nazwy: { polski: żurek, français: soupe au levain }
+  - name: Crème brûlée
+    emoji: 🍮
+    nazwy: { français: crème brûlée, 한국어: 크렘 브륄레 }
+  - name: 김치
+    emoji: 🥬
+    ntaskGroups: [a  oktput: {{ a  g, object: o.yaml, ta: {{yaml,sks: [{template: tra, output: {{ aml,sk g, object: o.yaa  g, object: o.yaml, ta: {{ aect: o.yaml,sks: [{template: tra, output: {{ a  bject: o.yaml, ta: {{ a : suszi

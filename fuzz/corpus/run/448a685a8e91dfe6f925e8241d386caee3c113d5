@@ -1,0 +1,16 @@
+taskGroups:
+  - name: client
+    object: api.yaml
+    tasks:
+      - template: client.js.tera
+        output: client.js
+--- api.yamimeout = /* timeout [ */ 300this.headers = {
+      // custom    };
+  }
+}
+--- .crank.manifest
+version: 1
+taskGroups:
+  client:
+  -?clie  client:
+  - client.js

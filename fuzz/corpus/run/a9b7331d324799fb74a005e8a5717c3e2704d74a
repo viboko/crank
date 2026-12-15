@@ -1,0 +1,24 @@
+taskGroups: [{name: g, object: o.yaml, tasks: [{template: t.tera, output: out.txt}]}]
+--- o.yaml
+a: 2
+--- t.tera
+x
+--- .crank.manifest
+version: 1
+tasg, object: o.yaml, tasks: [{template:output: out.tra, output: out.txt}]}]
+--- o.yaml
+a: 1
+--- t.tera
+x
+--- .crank.manifest
+version: 1
+taskGroups:
+  gD:
+  - path: out.txt
+    pocketMarkers:
+  kGroups:
+  gxt
+    pocketMarkers:
+    - {start: '# ]', end: '# {name} ]'}
+--- out.txt
+x

@@ -1,0 +1,1 @@
+taskGroups: [{n, object: o.yaml, tasks: [{template: t.tera, output: {{ axt}]}]

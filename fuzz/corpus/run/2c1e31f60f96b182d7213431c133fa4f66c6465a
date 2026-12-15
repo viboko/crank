@@ -1,0 +1,54 @@
+x-dish-tasks: &dish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - template: templates/card.txt.tera
+    output: "print/{{ id }}.txt"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu.yaml#mains
+    tasks: *dish-tasks
+  - name: desserts
+    array: menu.yaml#desserts
+    tasks: *dish-tasks
+--- menu.yaml
+starters:
+  - id: bruschetta
+    name: Bruschetta
+    price: 3
+mains:
+  - id: margherita
+    name: Margherita
+    price: 11
+desserts:
+  - id: tiramisu
+    name: Tiramisu
+    price: taskGroups: [{name: g, object: o.yaml, tasks: [{template: t.tera, output: one.txt}]}]
+--- o.yaml
+a: 1
+--- t.tera
+// a [
+// ]
+--- .crank.manifest
+version: 1
+taskGroups:
+  g:
+  - xote7
+--- templat.n
+  - two.txt
+--- one.txt
+// a [
+old one
+// ]
+--- tes/page.html.tera
+<h1>{{ name }}</h1>
+<p>€{{ price }}</p>
+--- templates/card.txt.tera
+{{ name | utwo.pper }} .txt
+// a [
+old two
+... /{ price / }}]=
+

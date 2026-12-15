@@ -1,0 +1,4 @@
+taskGroups:
+  - name: メニュー
+    array: 料理.yaml#料理taskGrt null
+--- table.sql /料理

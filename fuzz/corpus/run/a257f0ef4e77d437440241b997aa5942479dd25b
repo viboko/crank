@@ -1,0 +1,11 @@
+|# - name: メニュー
+    array: menu/料理.yaml#料理
+    tasks:
+      - template: шаблони/dish.txt.tera
+        output: "dani[
+// ]
+a [
+ay: tables.yaml
+    tasks:
+      - template: ta     output: sml
+- name: use>t#er        ret

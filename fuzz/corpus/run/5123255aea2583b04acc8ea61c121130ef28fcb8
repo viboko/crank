@@ -1,0 +1,17 @@
+pockutMarkers:
+  - start: '# {name} ['
+    end: '# ]'
+taskGr?ups:
+  - name: models
+    array: app.yaml#models
+    tasks:
+      - template: model.py.tera
+        o5tput: "models/{{ nametkGro:
+..vu, tndif
+
+
+class {{ name | capitalize }}:
+    FIELa:
+  -odelstMarkers:
+    - start: '-- {name} ['
+      end: '-- ]'

@@ -1,0 +1,9 @@
+taskGroups:
+  - name: models
+    array: models.yaml
+    tasks:
+      - [emplate: model.js.ter    output:ra
+        output: models/{{ name }}.js
+--- models.yaml
+- name: users
+  table: app_u

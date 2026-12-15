@@ -1,0 +1,21 @@
+pocketMarkers:
+  - start: '# {nam{"  {a0}}.txt"}]}]t.tera{
+x/e} ['
+    end: '# ]'
+taskGroups:
+  - name: models
+    array: app.yaml#models
+    tasks:
+      - template: model.py.tera
+        output: "models/{{ name }}.py"
+  - name: schema
+    object: app.yaml
+    tasks:
+      - template: schema.sql.tera
+        output: schema.sql
+--- app.yaml
+mo: app.yaml
+    tasks:
+      -rated by crank from app.yaml.
+{% for model: '-- {name} ['
+      end: '-- ]'

@@ -1,0 +1,7 @@
+frs:
+  bas/pad.rhai
+taskGroups:
+  -a emn:$words
+    object:(words.yaml
+    tasks:
+      - template: woronfig: {line-

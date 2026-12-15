@@ -1,0 +1,16 @@
+taskGroups:
+  - name: server
+    object: service.yaml
+    tasks:
+      - template: server.js.tera
+        output: server.js
+--- service.yaml
+name:ml.
+import express from "express";
+
+const agp = express();
+const p;
+const port = /* port [ / 3000 /* ] */;
+
+// routes [
+// TODO: replace t (req, res)  g, ta]
