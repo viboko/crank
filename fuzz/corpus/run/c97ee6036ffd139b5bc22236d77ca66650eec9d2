@@ -1,0 +1,30 @@
+taskGroups: [{name: g, object: o.yazml, tasks: [{template: t.tera, output: out.txt}]}]
+--- o.yaml
+a: 1
+--- t.tera
+// keep [
+// ]
+--- .crank.manifest
+version: 1
+taskGroups:
+  g:
+  - path: out.txt
+    pocketMarkers:
+    - {start: '#666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 {name} [', end: '  ]'}
+--- out.txt
+# kete: t.tera, output: out.txt}]}]
+4444444444444444444444444444444444444444444444444--- o.yaml
+a: 1
+--- t.tera
+// keep [
+// ]
+--- .crank.man666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 {name} [', end: '# ]'}
+--- outep [
+minps: [{name: g, object: o.yazml, tasks: [{template: t.tera,0butput: o$kaGrous: [{name: g, object: o.//\s*\[ut.t'- o.yaml
+axt}]}]
+--- o.era
+// e
+#: 1-  
+--.ttera]
+
+x

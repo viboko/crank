@@ -1,0 +1,6 @@
+pocketMarkers:
+  - start: '# X{name}[ '
+    end: '# ]'
+taskGroups:
+  - name: models
+    array: app.yata

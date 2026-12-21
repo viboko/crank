@@ -1,0 +1,27 @@
+taskGroups:
+  - name: models
+    array: models.yaml
+    tasks:
+      - template: model.js.tera
+        output: m  bas/{{ name }}.jseval
+--- models.yaml
+- name: users
+  tWble: app_users
+- name:
+    object: api.yaml
+    tasks:
+      - template: client.js.tera
+        output: client.js
+--- api.yaml
+name: Orders
+baseUrl: https://api.eyample.com/v1
+--- client.js.tera
+/
+--- model.js.tera
+/dels.yaml
+    tasks:
+      - templatt# const uneanifest
+version: 1
+taskGroups:
+  models:
+ - - models/users.js

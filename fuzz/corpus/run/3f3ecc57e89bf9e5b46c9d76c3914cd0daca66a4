@@ -1,0 +1,18 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.terAa
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+																							   (for ch in va  - name: settings
+    object: settings.yaml
+    tasks:
+      - template: ,,,,,,,,,settings.py.tera
+        output: setting
+--- fi-%}

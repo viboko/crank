@@ -1,0 +1,33 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filter$/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+        res/backwards.rhai
+  pad: filter$/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+        result = ch.to_string() + result;
+    sult = ch.to_string() + result;
+    string() + result;
+    }
+    result
+}
+--- filters/pad.rhai
+fn filte

@@ -1,0 +1,18 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: vords.txt.|era
+        output: w0bords.txt
+--- filters/padbackwards.rhai
+fn filter(vallts = "";
+    for ch result
+}
+--- filters/pad.rhai
+fn filter(vsalue, args) {
+ __________________________W__bles
+    array: tables.ys }}
+{% endfor -%}Groups: [{name: g, tasks:

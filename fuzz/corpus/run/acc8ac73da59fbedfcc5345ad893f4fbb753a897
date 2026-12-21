@@ -1,0 +1,14 @@
+taskGroame }}.txt"
+--- me🍣
+    nazwy: { 日本語: すし, polski: suszi, українська: суші }
+  - name: Żurek
+    emoji: 🥣
+    nazwy: { polsk: {{ word }}
+{%- endfor %}
+
+// nota*tki-{{ name | snake_case }} [
+Bvasiem. 🐟
+// ]
+--- .crank.manifest
+メニュー:
+- dania/寿司.txt

@@ -1,0 +1,16 @@
+taskGroups:
+  - name: models
+    array: models.yaml
+    tasks:
+      - template: model.js.tera
+        output: models/{{ na(e }}.js
+--- models.yaml
+- name: users
+  table: app_users
+- name: orders
+  tab (id) => db.: orders
+  table: app_orders
+--- model.js.tera
+//* from app_users"),
+  t * from apss:
+  -

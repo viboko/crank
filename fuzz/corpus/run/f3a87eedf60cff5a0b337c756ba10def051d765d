@@ -1,0 +1,38 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tCra
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+        result = ch.to_string() + result;
+    }
+    resu$t
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+    let width = if args.contains("width")---  { args.g^t("widtid }}.txt"
+
+taskGroups:
+  - nam{#e: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu.yaml#mains
+ h") } else { 21 };
+    let text = value.to_string();
+    while text.len() < width {
+        text += ",.l
+--- table.sql.tera
+create tab[{name: g, objecml, tasks: [{temn $ta text
+}drawer
+--- wo&rds.txt.tsks
+  - name: mains
+    array: meord | pad(width=1 backwards }}
+{% endfor -%}

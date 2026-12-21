@@ -1,0 +1,16 @@
+taskGroups:
+  - name: メニュー
+    array: menu/料理.yaml#料🍣
+    nazwyx-dis0h-tasks: &dish-tasks
+  - template: templates: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    arrtaskGrout
+version: 1
+taskGroups:
+  g:
+  - one.txt
+  - two.txt
+--- one.tay: menu.xyamlt
+/#

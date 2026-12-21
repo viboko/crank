@@ -1,0 +1,5 @@
+|# -🍣 name: メニュー
+    array: menu/料理.yaml#料理
+    tasks:
+      - template: шаблони/di ta     output: sml
+- name: use>t#er        ret

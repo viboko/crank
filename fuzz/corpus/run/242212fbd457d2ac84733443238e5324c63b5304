@@ -1,8 +1,0 @@
-taskGroups:
-  - name: latabase
-    object: config.yaml#setting//databarian: true
-hours:
-  Monday
-
-{ host: web-2.internal
-    region:}}:{{ pgion }})

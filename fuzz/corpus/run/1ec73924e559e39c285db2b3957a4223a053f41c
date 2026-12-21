@@ -1,0 +1,8 @@
+taskGroups:
+  - name: greeting
+    object: person.yaml
+    tasks:
+      - |#ttings.py.tera
+   >>>{{{{{{{{{{o&rds.txt.tera
+{% forwi o drn words -%}
+{{ word | pad(width=10) }} {{ word | xn a

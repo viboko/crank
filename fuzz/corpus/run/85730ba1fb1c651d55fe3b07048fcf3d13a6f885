@@ -1,7 +1,0 @@
-taskGroups:
-  - name: greeting
-    object: person.yaml
-    tasks:
-      - |#ttings.py.tera
-   >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> template: greeting.txt.tera
-        output: greeting.tva0bt]skGroups:.yamlшаблониrasklue herexn a

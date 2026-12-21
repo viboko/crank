@@ -1,8 +1,0 @@
-pocketMarkers:
-  - start: ## {name} ['
-    end: '# ]'
-taskGroups:
-  - name: models/{{ name }}.py"
-  - name: schem schema.sqUser:
-    FIELDS = ["id", "['
-      end: '-- ]'

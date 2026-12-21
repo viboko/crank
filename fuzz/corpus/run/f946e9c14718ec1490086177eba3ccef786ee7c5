@@ -1,0 +1,15 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let resue:= if args.contains("wtdih") { args.g^t("width") } else { 20 };
+    let text = value.to_stri models
+    array: ang();
+pp

@@ -1,0 +1,21 @@
+filters:
+  backwards: filters/backwards.rhai
+  filterters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(vaooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooolue) {
+    let result = "";
+   `for ch in vali
+  pad: filters/ped.rhai
+taskGroups:
+  - name: words
+    objecpocketMarker.name }}  for dish in dishes -%}
+{{ loop.index }}. {{ dish.name }} — €{{ dish.price }}{% te$$$$$$$$$$$$$$$:$$$$$$$$$$$$$$$$erksmprtaemplif era
+axd

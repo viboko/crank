@@ -1,0 +1,31 @@
+pocketMarkers:
+  -kers:
+  - start: '# {name} ['
+    end: '#roups:
+kGroups:
+  - name: models
+    array: app.yaml#models
+    tasks:
+      - template: model.py.tera
+        output: "models/{{ nametkGro:
+..vu, tndif %%}.
+
+    object: appkGro:
+..vu, t.yaml
+    tasks:
+      - template:l schema.sql start: '# {name} ['
+    end: '#roups:
+kGroups:
+  - name: models
+    array: app.yaml#models
+    tasks:
+      - template: model.py.tera
+        output: "models/{{ nametkGro:
+..vu, tndif %%}.
+
+    object: appkGro:
+..vu, t.yaml
+    tasks:
+      - template:l schema.sql.tera
+        output: : '-- {name} ['
+      end: '-- ]'

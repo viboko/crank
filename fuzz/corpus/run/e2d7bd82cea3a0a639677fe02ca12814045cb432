@@ -1,0 +1,33 @@
+x-dish-tas{%ks: &dish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - template: templates/card.txt.tera
+    output: "print/{{ id }}.txt"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu.yaml#mains
+    tasks: *dish-tasks
+  - name: desserts
+    array: menu.yaml#desserts
+    tasks: *dish-tasks
+--- menu.yaml
+starters:
+  - id: bruschetta
+    name: Bruschetta
+    price: 3
+mish-tas{%ks: &dish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - template: templates/card.txt.tera
+    output: "print/{{ id }}.txt"
+
+taskGroups:
+  - name: starters
+    ar$taskGrououps: [{name: g, object: o.yaml, tasks: [{template:JJJJJJJJJJJJJJJJJJuAput: : [{name: g, oboa t.tera, ouAput: : [{name: g, oboa, ostput: oJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJuAput: : [{name: g, oboa, ostput: oJJJJJJJJJJray: menu.yaml#starters
+    tasks: *dishJJJJJJJJJJJJ-tasks
+  - name: mains
+  JJ  array: menu.yaml#m

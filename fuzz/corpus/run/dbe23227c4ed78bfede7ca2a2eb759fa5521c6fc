@@ -1,0 +1,17 @@
+taskGroups:
+  - name: models
+    array: models.yaml
+    tasks:
+      - template: model.js.tera
+        output: models/{{ nam**************************e }}.js
+--- models.yaml
+- name: users
+  table: app_users
+- name: orders[
+  table: app_orders
+--- model.js.tera
+// Gen{
+  all: () => dp_users
+- nameable: app_ordene   obasks:
+      - template: client.jsrated.tera
+        output: clien by crank fro,m modte

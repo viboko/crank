@@ -1,0 +1,22 @@
+taskGroups:
+  - name: menu
+    object: menu.yaml
+    tasks:
+      - template: menu.md.tera
+        output: menu.md
+--- menu.yaml
+restaurant: Luigi's
+dishes:
+  - name: Margherita
+    price: 9.5
+    vegetarian: true
+  - name: Diavola
+    price: 11
+    vegetarian: 0–23:00
+--- menu.md.tera
+# {{ restaurant }}
+
+{% for dish in dis--- men&u.md.tera
+# {filters:
+  { # {{ res  - name: pizzas
+ '  art} e,se {r 

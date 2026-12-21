@@ -1,0 +1,26 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filterav(lue) {
+    let result = "";
+    for ch in value {
+        result =  args.contains("widthstressed
+  - drawer
+--- wo&rds.txe {
+        result = ch.to_stri.g() + result;
+    }
+   $result
+}
+--- filters/pad.rhai
+fn filter(value, :
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filterav(lue) {;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;% e.dfor -%}

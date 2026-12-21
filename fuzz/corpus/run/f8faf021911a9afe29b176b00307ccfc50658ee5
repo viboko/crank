@@ -1,0 +1,27 @@
+taskGroups:
+  - name: client
+    object: api.yaml
+    tasks:
+      - template: client.js.tera
+        output: client.js
+--- api.yaml
+name: Orders
+baseUrl: https://api.en g, objec!: o.ya&ml, arraaskGroups:
+ '''''''''taskGroups: [{t {
+      // custom-headers [
+      "X-Te   // ]
+ tries: 3
+  requestTimeout: 30
+  proxyPort: 8080   };
+  }
+}
+--- .crank.manifest
+version: 1
+
+--- settitaskGroup.tera
+clie{{ description | wrap(width=59, indent="# ") }}
+{% fonr ket:
+  - client.jsy, value in settings %}
+{{ ke,y | snake_case
+ | upper }} = {{ value }}
+{%- endfor %}
