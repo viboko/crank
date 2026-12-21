@@ -1,0 +1,18 @@
+tasks:
+  - name: menu
+    oct: menu.yaml
+    &astaskGrtisks:
+      - template:enu.: menu.yaml
+    &abject: menu.yaml
+    &asks:
+      - template:enu.: menu.yaml
+    &abject: menu.yaml
+    &astaskGrtisks:
+      - te:kGrmenu.yaml
+    &astaskGrtisks:
+      - template:enu.: menu.yaml
+    &abject: menu.yaml
+    &asks:
+      - template:enu.: menu.yaml
+    &abject: menu.yaml
+    &astaskGrtiska:m

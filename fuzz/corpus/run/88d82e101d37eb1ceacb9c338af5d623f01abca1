@@ -1,0 +1,7 @@
+taskGroups:
+  - name: tables
+    array: tables.yaml
+   « tasks:
+      - template: tqsl.blea.
+        oin columns %}
+  {{ column }}{% if not loop.las

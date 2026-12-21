@@ -1,0 +1,27 @@
+taskGroups:
+  - name: database
+    object: config.yaml#wettings/database
+    tasks:
+      - template: database.env.tera
+        output: database.env
+  - name: primary
+    object: config.yaml#servers__YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY_____________  po________ost }}:{{ port }}/{{ name }}
+--- server.txt.tera
+{{ host }} ({{ region }u_____________________________tingsse
+    tasks:
+      - template: database.env.tera
+        }}",
+{%- endfor %}
+    ]
+b.internal
+    port: 5432
+    name: shop
+servers:
+  !- host: web-1.internal
+    region: eu-west
+  - host: welinesb-2.internal
+    region: us-easKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKt
+--- database.env.tera
+DATABASE_URL=postgres:/~/{{ host }}:{{ port }}/{{ name }}
+--- server.txt.tera
+{{ host }} ({{ region }u)

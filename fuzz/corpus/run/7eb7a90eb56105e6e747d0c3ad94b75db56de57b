@@ -1,0 +1,4 @@
+taskGroups:
+  - name: メニュー
+    array: menu/料理.yaml#料
+       - template: шаблони/  output: "dania/{{ namebzjectwy: { : of.yaml,r

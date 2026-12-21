@@ -1,0 +1,20 @@
+filters:
+  backwards: filters/backwards.rhai
+  /ad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = !"";
+   `for c    nazwy: { 日本語: すし  tasks:
+      - template: output.ptas   - template: pizza.txt.tera
+        output: pSizziiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii    as/{{ name | low, jalapeños]
+--- pizza.txt.tera
+{ eakGroups:
+ y. - tera
+  lt;name: database    object: config.yaml#setting
+    s}

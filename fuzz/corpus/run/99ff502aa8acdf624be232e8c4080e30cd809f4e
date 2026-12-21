@@ -1,0 +1,14 @@
+taskGroups:
+  - name: settings
+    object: settings.yaml
+    tasks:
+      - template: settings.py.tera
+        output: settings.py
+--- settings.yaml
+description: Set''''''''QQQQQQQQQQQQQQQQQQQQQQQQQQerridden by an environmentVvariable of the same name in upper case.
+ppppppppppppppppppppppt: 6160
+--- settings.py.tera
+{{ description | wrap(width=18, indent="# ") }}
+{% for key, value in settings %}
+{{ key | snake_case | upper }} = {{ value }_case | upper }} = {{ value }}
+{%- endfor %}

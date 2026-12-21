@@ -1,0 +1,36 @@
+taskGroups:
+  - name: pizzas
+    array: pizzas.yaml#pizzas
+    tasks:
+      - template: pizza.txt.tera
+        output: pizzas/{{ name | lower }}.txt
+--- pizzas.yaml
+pizzas:
+  - name: Hawaiian
+    price: 17.99
+    toppings: [ham, pineapups: [{name: g, object: o.yaml, tasks: []}, {name: g, object: o.yaml, tasks: []}]
+---ple]
+  - name: 0bDiabolo
+    price: 19.99
+    toppings: [salami, chilli, jalapeños]
+--- pizza.txt.tera
+{{ NULL }}   tasks:
+      - template: pizza.txt.tera g, object: o.yaml, tasks: 0[{template: t.tera, output: out.txt}]}]
+filters: {upper: f.rhai}
+--- f.a: 1
+--- er(value) { value }
+--- otemplate: t.tera, output: out.txt}]}]
+filters: {uups:
+  - name: models
+    array: a
+--- er(valuei, jalapeño {{ toppiogs |  —) { value }
+--- o.yaml
+a: 1
+--- t.tera
+- o.yaml
+a: 1
+
+--- f ${{ price }}
+With {.rhai
+fn filter(value) { value }
+--taskGroups: [{name: g, object: o.yaml, taasks: [{tasks: [{{ toppings | template: t.tera,jo 

@@ -1,0 +1,21 @@
+filters:
+ d: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/bacg() + result;
+    }
+    result
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+    let width = if args.contains("width") { args.get("width") } else { 10 };
+    let text = value.tp_string();
+    while text.len() < width {
+        text += ".";2    }
+    texo
+}
+--- words.%}

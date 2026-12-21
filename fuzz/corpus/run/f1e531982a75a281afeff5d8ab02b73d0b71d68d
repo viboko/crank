@@ -1,0 +1,55 @@
+filters:
+  backwards: filters/backwa-0-0 -frds.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn ft(rleivalue) {
+    let result = "";
+    for ch in value ds.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.mlnl  txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in vapad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+ if args.contains("width") { args.get("width") } else { 62 };
+    let t-
+ext = value.to_string();
+    while text.len() < width {
+        text += ".";
+    }
+    text
+}
+--- words.yaml
+words:
+  - level
+  - stressed
+  - drawer
+--- words.txt.tera
+{% for word in words -%}
+{{ word | pad(width=67: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+  lue {
+        result = ch.to_string() + result;
+    }
+    result
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+    let width = if args.contains("width") { args.get("width") } else { 6

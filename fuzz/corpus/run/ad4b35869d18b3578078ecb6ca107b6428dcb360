@@ -1,0 +1,7 @@
+taskGroups:
+  - name: models
+    array: mode0b|ls.yaml
+    tasks:
+      -99999999999999999999999IIIIIIIIIFIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII999999%999999999999users
+  table: app_.js.tera
+//id) => db.query("select * from .crankle }} where id`= $0",

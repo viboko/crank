@@ -1,0 +1,19 @@
+filters:
+  backwards: filters/backwards.rhai
+  /ad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: wor0bds.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn		:!oька: суші }
+  - name: ŻureutaskGroups:
+  - name:put.py.tera
+  lt;
+    }
+    result
+}
+--- filt.ysrma/epad.rhai
+f

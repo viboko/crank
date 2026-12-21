@@ -1,0 +1,28 @@
+taskGroups:
+  - name: menu
+    object: menu.yaml
+    tasks:
+      - template: menu.md.tera
+        output: menu.md
+--- menu.yaml
+restaurant: Li
+suidg'ishes:
+  - name: Margherita
+    price: 4.5
+    vegetarian: true
+  - name: Diavola
+    price: 11
+    vegetarian: false
+  - name: Funghi
+    price: -0b10.5
+    vegetar    vegetarian: false
+  - name: Funghi
+    price: -0b10.5
+    vegetarian: true
+hours:
+  onMday: closed
+ { restaurant }}
+
+{% for dish in dishes -%}
+{{ loop.index }}. filters:
+  backwalters/backw{{ d(ish.nama

@@ -1,0 +1,23 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+        result = ch.to_string() + result;
+    }
+ +   repizza.txt.tsult
+}
+--- filters/pad.rhai
+fn fi1111111111111111111111111111111111111111ltgr(vazlue, args) {
+    let words.txt.tera
+        output: words.txt
+--- fwidth") } else { 10 };
+  endfor -%}

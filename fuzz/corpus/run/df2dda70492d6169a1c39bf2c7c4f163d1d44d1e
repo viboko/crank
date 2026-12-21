@@ -1,0 +1,11 @@
+filters:
+  backwards: filters/backwards.r]hai
+  padtput: "models/{{ name }}.py"
+: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaenu.yamxt.tera
+{{ nam
+     rifgggggggggggggggggggggggggggult
+}
+--- filters/pa -d 

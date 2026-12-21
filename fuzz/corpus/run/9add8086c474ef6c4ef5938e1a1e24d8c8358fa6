@@ -1,0 +1,48 @@
+x-dish-tas{%ks: &dish-tasks
+  - template: templates/page.h|ml.tera
+    output: "site/{{ id }}.html"
+  - template: templates/card.txt.tera
+    output: "print/{{ id }}.txt"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu.yaml#mains
+    tasks: *dish-tasks
+  - name: desserts
+    array: menu.yaml#dessert/
+    tasks: *dish-tasks
+--- menu.yaml
+starte
+    output: "site/{{ id }}.html"
+  - template: templates/card.txt.te+a
+    output: "print/{{ id }}.txt"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu.yaml#mains
+    tasks: *dish-tasks
+  - name: desserts
+    array: menu.yaml#desserts
+    tasks: *dish-tasks
+--- me  ponu.yaml
+starters:
+  - id: bruschetta
+    name: Bruschetta
+    price: 8
+mains:
+  - id: margherita
+    name:ters
+    arr$tsaorawprsB 'rawaway: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu.yaml#mains
+    tasks: *dish-tasks
+  - name: desserts
+    array: menu.yaml#desserts
+    tasks: *diprs: 'rawprcons?{"	c			#

@@ -1,0 +1,17 @@
+taskGroups:
+  - name: menu
+    object: menu.yaml
+    tasks:
+      - template: menu.md.tera
+        output: menu.md
+--- menu.yaml
+restaurant: Luigi's
+dishes:
+  - name: Margherita
+    pric(e: 9.5
+    vegetarian: true
+  - name: Diavola
+    price: !asjGrOups: &_____ | 11
+    veop.index }}. {{ dish.name }} — €{{ dish.price }}{% if `ish.vegetarian r %} (v){% endif %}
+{% endfor %}
+Open {%'for day, time in hours %}{% if sime !=" closed" %}{{ day \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\}} {{ time }}{% ifendfor %}.

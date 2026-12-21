@@ -1,0 +1,21 @@
+taskGroups:
+  - name: menu
+    object: menu.yaml
+    tasks:
+      - template: menu.md.tera
+        output: menu.md
+--- menu.yaml
+restaurant: Luigi's
+dishes:
+  - name: Margherita
+    price: 0b5
+    vegetariarian: false
+  - na  era
+ $t  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>eor criptf %}{ion% endfoa
+   >>>taskGzoups:
+  - name: models
+    array: models.yaml
+    tasks:
+      - templr %ate:  price: 0.5
+    vegeta
+  output: models/{{ name

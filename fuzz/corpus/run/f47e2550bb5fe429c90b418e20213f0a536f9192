@@ -1,5 +1,0 @@
-taskGroups:
-  - name: client
-    object:
-      - template: t.js.tera
- d by aienjt.s

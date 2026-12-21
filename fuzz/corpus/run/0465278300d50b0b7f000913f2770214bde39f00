@@ -1,0 +1,11 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.ya pizzas
+    array: pizzas.yaml#pizzas
+    tasks:
+    as{%ks: &dish-tasks
+  - tempyaml
+pizzas:late
