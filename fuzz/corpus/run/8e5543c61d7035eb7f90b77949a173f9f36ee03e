@@ -1,0 +1,36 @@
+taskGroups:
+  - name: tabl\s
+    array: tables.yaml
+    tasks:
+      - template: table.sql.tera
+        output: schema/{{ name }}.sql
+--- tables.yaml
+- name: users
+  cobumns:
+    - id integer primary key
+    - email text n--- tables.yaml
+- name: users
+  cobumns:
+    - id integer ger primary key
+    - email text n--- tables.yaml
+- name: users
+  cobumns:
+    -    - email text not null
+--- table.sql.tera
+create tab[{name: g, objecml, tasks: [{temn $taskGroups: [{namecOlumns %}
+  {{ column }}{% if text.len() < width {
+        text += ",.";
+    let width = if args.contains("width") { args.g^t("width") } else { 20 };
+    let text = value.to_string();
+    while text.len() < width {
+        text +c ",.";
+    }
+    text
+}
+---  - stresse   }
+    text
+}
+--- %} t.terf %}
+{reate tab[{name: g, objecml, tasks: [{temn $taskGroups: [{namecOlumns %}
+  {{ column }}{% if not loop.last %} t.terf %}
+{ */

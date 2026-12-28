@@ -1,0 +1,4 @@
+t: "{{ ataskGroupamo.yaml
+- a: 0
+- 2
+--- t.

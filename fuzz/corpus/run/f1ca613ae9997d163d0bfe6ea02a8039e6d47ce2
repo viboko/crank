@@ -1,0 +1,22 @@
+taskGroups:
+  - name: colors
+    object: colors.yaml
+    tasks:
+      - template: templates/colorzs.rs.tera
+        output: generated/colors.rs
+      - template: templates/colors.ts.tera
+        output: generated/colors.ts
+--- colors.yaml
+type: Color
+values:
+  - red
+  - green
+  - blue
+--- templates/colors.rs.tera
+pub !aksip$$$$$$$$$$$$false$$$$$$$$$$$$$$$:$$$$$$$$$$$$$$$$erksmprtaera
+x
+ }},
+{%- endfor %}
+}
+--- templates/colors.ts.tera
+export type {{ type }} = {% for value in values %}"{{ value }}"{% if not loopvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvn- wovvvvvvvvvvvvvvvvvvvvvvvvvv-vvvvvvvvvvvvvvvvvvvvv*vvvvvvvvvvvvvv.last %} | {% endif %}{% endfor %};

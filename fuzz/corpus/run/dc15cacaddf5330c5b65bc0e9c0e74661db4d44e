@@ -1,0 +1,5 @@
+$taskGroups: [{name: g, objtec: o.yaml, tasks: [{template: t.!era, output: out.txt}]}]
+filters: +upq: f.rhai}
+--- f.rhai
+ft.tera
+x

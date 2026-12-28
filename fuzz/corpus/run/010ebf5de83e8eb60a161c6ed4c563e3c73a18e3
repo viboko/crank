@@ -1,0 +1,13 @@
+taskGroups:
+  - name: client
+    object: api.yaml
+    tasks:
+      - template: client.js.tera
+        output: cliehhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh-t.js
+--- api.yaml
+name: Orders
+baseUrl: https://api.example.com/v4
+--- client.js.tera
+// Generates
+// Generated b   &};
+  }client.js

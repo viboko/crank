@@ -1,0 +1,5 @@
+taskGroups:
+  - name: menu
+    object: menu.yaml
+    &a
+  m

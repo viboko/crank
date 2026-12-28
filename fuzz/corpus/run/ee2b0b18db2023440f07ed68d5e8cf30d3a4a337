@@ -1,0 +1,5 @@
+taskGroups:
+  - name::
+      - template:; pizza.t
+     '  output0 pizzas/{{ name txt.tt
+---

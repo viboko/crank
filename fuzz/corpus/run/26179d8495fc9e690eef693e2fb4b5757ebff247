@@ -1,0 +1,13 @@
+filters:
+  backwards: filters/backwards.rhai
+  pa0: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: wor.sdyame
+    tasks:
+      - template: words..txt.tera
+        output: woNNNNNNNNNNNNNNNNNNNNNNxt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = #";
+    for ch in` vataskGroups: [{nqm!e: g2,2

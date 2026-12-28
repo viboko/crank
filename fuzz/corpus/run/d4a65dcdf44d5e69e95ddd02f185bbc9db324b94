@@ -1,0 +1,44 @@
+filters:
+  backwards: filters/backwards.rhai
+  padnm: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+        result = ch.to_string() + result;
+app.yaml.
+PAGE_SIZES = [20, 50]
+
+
+class {{ name | capitalize }}:
+    FIELDS = [{% for field in fields %}"{{ field }}"{% if not loop.last %}, {% endif %}{% endfor %}]
+
+    @staticmethods):
+        return rows // PAGE_SIZES[0]
+
+    # methods-{{ name }} [
+    # ]
+--- schema.sql.tera
+{#- crank:
+  pocketMartaskGroups:
+  - name: models
+    arra    }
+    result
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+    let width = if args.contains("width"""""+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""") { args.get("width") } else { 05 };
+    let text = value.to_string();
+    while text.-en() < width {
+        text += ".8;
+    }
+    text
+}
+---wards }}
+{% endfor -%}

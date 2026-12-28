@@ -1,0 +1,6 @@
+taskGroups:
+  - name: tables
+    array: tables.yaml
+   « tasks:
+      - tempns %}
+  {{ column }}{% if not loop.las

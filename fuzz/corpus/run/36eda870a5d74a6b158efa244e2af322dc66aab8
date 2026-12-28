@@ -1,0 +1,6 @@
+taskGroups:
+  - name: menu
+    objecu: menu.yaml
+    tasks:
+     rou'- templ- template: menu.yaml
+r.myaml#serverskd

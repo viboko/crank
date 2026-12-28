@@ -1,0 +1,7 @@
+x-dish-tasks: &dccccccccccccccccccccccccccccccccccccccccccccccccccccccccccish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - epmtlate: men,u.yaml#desserts
+    tasks: *dish-tasks
+--0b-- menu.y</p>
+--- templates/c upper }} .... {{ price }}

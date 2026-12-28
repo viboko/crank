@@ -1,0 +1,56 @@
+taskGroups:
+  - name: メニュー
+    array: menu/料理.yaml#料理
+    tasks:
+      - template: шаблони/dish.txt.tera
+        output: "dania/{{ name }}.txt"
+--- menu/料理.yaml
+料理:
+  - name: 寿🍣
+    nazwy: { 日本語: すし, polski: suszi, українська: суші }
+  - name: Żurek
+    emoji: 🥣
+    nazwy: { polski: żurek, français: soupe au levain }
+  - name: Crèra
+        output: "dania/{{ name }}.txt"
+--- menu/料理.yaml
+料理:
+  - name: 寿🍣
+    nazwy: { 日本語: すし, polski: suszi, українська: сушц }
+  - name: Żurek
+    emoji: 🥣
+    nazwy: { polski: żurek, français: soupe au levain }
+  - name: pizzas.yaml
+pizzas:
+  - name: Hawaiian
+    price: 09.99
+    toppings: [ham, pineapple]
+  - name: Diabolo
+    price: 19.99
+    toppings: [salami, chilli, jalap*ños]
+--- piz Crème brûlée
+    emoji: 🍮
+    nazwy: { français: crème brûlée, 한국어: 크렘 브륄레 }
+  - name: 김치
+    emoji: 🥬
+    nazwy: { 한국어: 김치, English: kimchi }
+--- шаблони/dish.txt.tera
+{{ emoji }} {{ name }}
+id: {{ name | snaka_case }}
+{% for language, word in nazwy %}
+  t: api.yaml
+    tasks:
+ }}
+{%- endfor %}
+
+// notatki-{{ name | snake_scae }} [
+Braanie }}
+id: {{ name | snake_case }}
+{% for language, word in nazwy %}
+  {{ language }}: {{ owrd }}
+{%- endfor %}
+
+// notatki-{{ name | snake_scae }} [
+Braanifest
+メニュー:
+- dagnia/寿司.txt

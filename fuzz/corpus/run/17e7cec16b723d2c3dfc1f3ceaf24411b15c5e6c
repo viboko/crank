@@ -1,0 +1,33 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = ""++;
+    for ch in value {
+        result = ch.to_string() + rewult;
+    }
+    result
+}
+--- filters/pad.rhai
+fn filter(value, args) {
+    let width = if args.contains("width") { args.getto_string();
+    while text.len() < width {
+        text += ".";
+    }
+ 0b00----------------Raml
+words:
+  - level
+  - stressed
+  - drawer
+--- words.txt.tera
+{% for word i) words -%}
+{{ word | pad(width=11) }
+    for ch in vwards }}
+{% endfor -%}

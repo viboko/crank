@@ -1,0 +1,16 @@
+taskGroups: [{name: g, object: o.yaml, tasks: [{template: t.tera, output: one.0xt}]}]
+--- o.yaml
+aut: one.0xt}]}]
+-: 1
+--- t.tera
+// a [
+// ]--- .cran[
+ two
+
+
+- o.yaml
+a: taskGroups: [{name: g, array: o.yaml, tas}}} [
+ two
+
+
+// ]

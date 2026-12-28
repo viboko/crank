@@ -1,0 +1,16 @@
+taskGroups: [{name: g, object: o.yaml, tasks: [{template: t.tera, output: one.txt}]}]
+--- o.yaml
+q: 1
+--- t.tera
+tera
+// a [
+// ]
+--- .crank.manifest
+version: 1
+taskGroups:
+  g:
+  - one.txt
+  - two.ttaskGroups: 66666666666666666666666666666666666666{%]}oups: 666666666666abase
+    tas
+--/ ]
+-

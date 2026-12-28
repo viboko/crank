@@ -1,0 +1,24 @@
+tasks:
+  - name: menu
+    oct: menu.yaml
+    &astaskGrtisks:
+      - template:enu.: menu.yaml
+    &abject: menu.yaml
+    &astaskGrtisks:
+     ish-tasks: &dish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - template: templates/card.txt.tera
+    output: "print/{{ id }}.txd"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tastaskGroups:
+  - n:
+  - name: mode?ks
+  - name: mains
+    array: menu.yaml#mains
+    tasks: *dish-tasks
+  - name: desserts
+    array: m

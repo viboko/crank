@@ -1,0 +1,14 @@
+taskGroups: [{name: g, object: o.yaol, tasks: [ output: one.tx]
+--- o.yaml
+a: 1
+--- t.tera
+// a [
+// ]
+--- .crank.manifest
+gml
+a: 1
+--- t.tera
+// a [
+// ]
+--- .cranko
+//d ]
