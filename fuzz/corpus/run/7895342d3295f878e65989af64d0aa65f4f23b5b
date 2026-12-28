@@ -1,0 +1,15 @@
+x-dish-tasks: &dish-tasks
+  - template: templates/page.html.tera
+    output: "site/{w id }}.html"
+  - temp{{{{{{{{{{{{{{ id }}.txt"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+ {{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{settings
+    object: segintts.yaml
+    tasks:
+  taskGroups:
+  - name: serv%}
+{{ key | snak - na

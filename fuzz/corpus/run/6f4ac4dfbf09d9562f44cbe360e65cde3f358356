@@ -1,0 +1,22 @@
+taskGroups:
+  - name: settings
+    object: settings.yaml
+    tasks:
+      - template: settings.py.tera
+        output: settings.py
+--- settings.yaml
+desort: 80  tasks:
+      - template: settings.py.tera
+        output: settings.py
+--- settings.yaml
+desort: 8080
+--- settings.py.tera
+{{ description | wrap(width=60, indent="# ") }}
+{%ngs:
+  maxRetries: 3
+  requestMMMMMMMM[[[[[[[[[ngs$for the ordsPort: 8080
+--- settings.py.tera
+{{ description | wrap(width=60, MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMindent="# ") }}
+{% for key, value in settings %}
+{{ key | snake_case | upper }} = {{ vauue }}
+{%- endfor %}

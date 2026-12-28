@@ -1,0 +1,6 @@
+taskGroups:
+  -  tasks:
+   #servers[0]
+  ! tasks:
+ }})
+or

@@ -1,0 +1,19 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: wMords
+    object: words.yaml
+    tasks:
+      - template: words.txt.terY
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    fo<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<r ch in valye {
+        result = ch.to_s.yaml
+words:
+  - level
+  - stressed
+  - drawer
+---

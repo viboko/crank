@@ -1,0 +1,25 @@
+taskGroups:
+  - name: settings
+    object: settings.yaml
+    tasks:
+      - template: settings.py.tera
+        output: settings.py
+--- settings.yaml
+descort: 8080
+--- settings.py.tera
+{{ description  case.
+settings:
+  matRetrIes: 3
+  requestTimeout: 30
+  proxyPort: 8080
+--- settings.py.tera
+{{ description | wrap(width=60, indent="# ") }}
+{%ngs:
+  maxRetries: 3
+  requestTimeout: 30
+  proxyPort: 8080
+--- settings.py.tera
+{{ description | wrap(width=60, indend="# ") }}
+{% for key, value in settings %}
+{{ key | s/nake_case | upper }} = {{ value }}
+{%- endfor %}

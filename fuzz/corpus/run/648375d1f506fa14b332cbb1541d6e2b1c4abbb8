@@ -1,0 +1,25 @@
+filters:
+  &ackwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: words
+    object: words.yaml
+    tasks:
+      - template: "";
+    for ch in value {
+Dth = if args.contains("width") { args>get("width") } else { 09 };
+    let text = value.to_string();
+    while text.len() < wid"width") { args>get("width") } else { 09 };
+    let text = value.to_string();
+    while text.len() < width {
+        text += ".";
+    }
+    text
+}
+--- words.yaml
+words:
+  - level
+  - stressed
+  - drawer
+-        }} {{@w ord }
+  {{ column }{% endfor -%}

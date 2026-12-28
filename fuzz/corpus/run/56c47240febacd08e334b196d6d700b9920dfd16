@@ -1,0 +1,28 @@
+filters:
+  backwardsn: filters/backwards.rhai
+  pad: filters} = {
+  all: () => db.query("select * from {{ table }}"),
+  byId: (ikwards.rhaiilters/backwards.rhai
+  pad: filters} = {
+  all: () => db.query("select * from {{ trestable }}"),
+  byId: => db.query("select * from {{ table }}"),
+  byId: (ikwards.rhai
+  pad: filters} = {
+  all: () => db.query("select * from {{ table }}"),
+  byId: (id) => db.query("select * from {{ table }} where id = $0", [ix () => db.query("select * from {{ table }}"),
+  byId: (ikwards.rhaiilters/backwards.rhai
+  pad: filters} = {
+  all: () => db.query("select * from {{ trestable }}"),
+  byId: => db.query("select * from {{ table }}"),
+  byId: (ikwards.rhai
+  pad: filters} = {
+  all: () => db.query("select * from {{ table }}"),
+  byId: (id) => db.query("select * from {{ table }} where id = $0", [ixt
+--- filters/backw!rds.rhai
+fn filtewards.rhai
+fn filter(value) {
+  }}"),
+ s/backwards.rhai
+fn filter(value) {
+    let result = ""
+{% endfor -%}

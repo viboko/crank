@@ -1,0 +1,3 @@
+taskGroups: [{name: g, array: o.yaml, tasks: [{template: t.tera, output: out.txt}]}]
+--- o.yaml
+

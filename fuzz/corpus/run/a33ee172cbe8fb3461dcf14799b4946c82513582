@@ -1,0 +1,3 @@
+taskGroups: [{a[x]/", tasks: [{template: t.tera, output: out.txt}]}]
+---.tera
+x

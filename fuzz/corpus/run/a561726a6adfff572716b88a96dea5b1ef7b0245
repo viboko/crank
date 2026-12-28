@@ -1,0 +1,17 @@
+pocketMarkers:
+  - start: '# {name} ['
+    end: '# ]'
+taskGroups:
+  - name: models
+    array: app.yaml#models
+    tasks:
+      - template: model.py.tera
+        output: "models/{{ name }}.py"
+  - name: schema
+    object: app.yaml
+    tasks:
+      - template: schema.sql.tera
+        output: schema.sql
+--- app.yaml
+models:
+  -taskGroups: [{name:.tera, oktput: {{ a  g, object: o.yaml, ta: {{ a  g, object: o.yaml,sks: [{template: tra, output: {{ a  oktput: {{ a  g, object: o.yaml, ta: {{ a  g, objwidtho.yaa  g, object: o.yaml, ta: {{ a  g, object: o.yaml,sks: [{template: tra, output: {{ a  oktput:o.yaml, 5

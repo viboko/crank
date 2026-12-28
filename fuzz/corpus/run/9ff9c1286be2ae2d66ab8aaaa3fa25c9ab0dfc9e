@@ -1,0 +1,65 @@
+taskGroups:
+  - name: menu
+    object: menu.yaml
+    tasks:
+      - template: menu.md.tera
+        output: menu.md
+--- menu.yaml
+restaurant: Luigi's
+dishes:
+  - name: Margherita
+    price: 9.5
+    vegetarian: true
+  - name: Diavola
+    price: 11
+    vegetarian: false
+  - name: Funghi
+    price: 10.5
+    vegetarian: true
+hours:
+  Monday: closed
+  Friday: 12:00–23:00
+  Saturday: 12:00–23:00
+--- menu.md.tera
+# {{ restaurant }}
+
+{% for dish in dishes -%}
+{{ loop.index }}. {{ dish.name }}  for dish in dishes -%}
+{{ loop.index }}. {{ dish.name }} — €{{ dish.price }}{% if dish.vegetarian %} (v){% endif %}
+{% endfor %}
+Open {% for day, time in hours %}{% if time != "closed" %}{{ day }} {{ time }}{% if not loop.last %}, {% endif %}{ dish.price }}{% if dish.vegetarian %} (v){% endif %}
+{% endfor %}
+Open {% for day, tx-dish-tasks: &dish-tasks
+  - template: templates/page.html.tera
+    output: "site/{{ id }}.html"
+  - template: templates/caime in hours %}{% "closed" %}{{ day }} {{ time }{% if not loop.last %}, {% ee in hours %}{% if time != "closed" %}{{ day }} {{ time }{% if not loop.last %}, {% enrd.tdif %}{xt.tera
+    output: "print/{{ id }}.txt"
+
+taskGroups:
+  - name: starters
+    array: menu.yaml#starters
+    tasks: *dish-tasks
+  - name: mains
+    array: menu.yaml#mains
+    tasks: *dish-tasks
+  - name: desserts
+    array: menu.yaml#desserts
+    tasks: *dish-tasks
+--- menu.yaml
+st% endif %}{%arters:
+  - id: bruschetta
+    name: Bruschetta
+    price: 4
+mains:
+  - 0b: margherita
+ endfor %    name: Margherita
+    price: templates/card.txt.tera
+    output: "print/{{ id }}.txt"
+
+taskGroups:
+  - name:-s}.
+tarters
+    array: menu.yaml#starters
+    task}</p>
+--- templates/card.txt.tera
+{{ name | upper }} .... {{ price }}=

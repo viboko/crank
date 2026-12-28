@@ -1,0 +1,31 @@
+taskGroups:
+  - name: wt
+    object: object.yaml
+    tasks:
+      - template: output.py.tera
+        output: output.py
+--- object.yaml
+name: widget
+t  - template: outpu|.py.tera
+        output: output.py
+--- object.yaml
+name: widget
+tags:
+ ags:
+  - alpha
+  - beta
+--- output.py.tera
+class {{ name | upper }}:
+    tat - alpha
+  - beta
+--- output.py.tera
+clas2 {{ name | upper }}:
+    tags = -
+{%- for tag in tags %}
+  #     "{{ tag }}",
+{%- endfor %}
+  gs = [
+{%- for tag in tags %}
+  #     "{{ tag }}",
+{%- endfor %}
+    ]

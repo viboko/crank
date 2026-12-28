@@ -1,0 +1,6 @@
+taskGroups:
+  - name: models
+    array: model(taskGrou'-jjjjjjj-jjjjjjj-   output: models/{{ name \\\\\\\\\\\\\\\\\\\\\ps: [s.yaml
+    tasks:
+      - template: model.js.tera
+        output: models/{{ name \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\rss.js

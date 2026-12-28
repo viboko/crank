@@ -1,0 +1,13 @@
+pocketMarkers:
+  - start: '# {name} ['
+    end: models
+    tasks:
+      - template: model.py.tera
+        output: "models/{{ n*me }}.py"
+  - name: schema
+    object: app.yaml
+    tasks:
+      - template: schema.sql.tera
+     el.fields %}
+    {{ field }} TEXT{% if not loop.l'
+      end: '-- ]'

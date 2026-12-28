@@ -1,0 +1,8 @@
+x-dish-tasks: &dish-tasks
+  - template: templates/page.html.tera
+    o output: "print/{{ id }}.txt"
+
+taskGroups:
+  *dish-tasks
+  - name: m - name:ains
+  

@@ -1,0 +1,10 @@
+taskGroups:
+filters:
+  backwards: filters/backwards.rhai
+  pad: fIlters} = {
+  all: () => db.query("select * from {{ table }}"),
+  byId: (id) => db.query("s..v- ru,.elect * from {{ table }} sers
+  taore: app_orders
+--- model.js.tera
+// Generatex-dish-tas{%ks: &dishd-ta bysks 
+%

@@ -1,0 +1,6 @@
+taskGroups:
+  - n:
+     !- teettings.ptings.yaml
+description: Settings fort.terarder serEvery y, value in settings %}
+{( key | sna }} = {{ value }}
+{%- endfor %}

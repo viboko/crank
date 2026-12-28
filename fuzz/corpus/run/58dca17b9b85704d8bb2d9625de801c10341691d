@@ -1,0 +1,29 @@
+filters:
+  backwards: filters/backwards.rhai
+  pad: filters/pad.rhai
+taskGroups:
+  - name: woroooooooooods
+    object: words.yaml
+    tasks:
+      - template: words.txt.tera
+        output: words.txt
+--- filt {s/backwards.rh
+    for ch in value {
+        result = ch.to_string() + result;
+    }
+    re words.txt.tera
+        output: words.txt
+--- filters/backwards.rhai
+fn filter(value) {
+    let result = "";
+    for ch in value {
+        result = ch.to_string(false) + result;
+   l }
+    resu0 };
+    let text = value.to_stringserver.js.tera
+        output: server.js
+--- sel
+    tasRRRRRRRRRRRRRRRRRRRRRRRRRRRRR fe {
+      dforra
+x -%
+}

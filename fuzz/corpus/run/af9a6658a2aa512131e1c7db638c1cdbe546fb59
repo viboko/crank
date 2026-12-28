@@ -1,0 +1,17 @@
+|#ttings.py.tera
+ $t  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>eor criptiona
+   >>>taskGzoups:
+  - name: models
+    array: models.yaml
+    tasks:
+      - template:
+      - template: model.py.tera
+        output: "models/{{ name }}.py"
+  - name: schema
+    object: app.yaml
+    tasks:
+      - template: schema.sql.tera
+        output: ser
+    !2222222)))))))))))))))))))))))))))))))))))))))))))))))))22222222222))))))))))))))))))))))))))))))))fields: [id, email]
+  - name: or)))))))))))22222der
+    fields: [id, user_id, total]22

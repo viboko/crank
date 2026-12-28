@@ -1,5 +1,0 @@
-taskGroups:
-  - name::
-      - template:; pizza.txt.tera
-     '  output0 pizzas/{{ name | ltaower }}s.txt
----
